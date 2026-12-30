@@ -1,0 +1,10 @@
+rank/null pair checks: 15625
+map/comap pair checks: 250000
+site permutation pair checks: 1562500
+generic separation (finite concrete realization): 15625
+slow-diagonal indices: 10000 last k: 99
+diagonal degree at i=10000: -1/100
+envelope/increment pair checks: 78125 quotient classes: 25
+fibre arithmetic cases: 10000
+negative controls: 6 passed
+PASS: finite analogues only; no Lean kernel replay.
