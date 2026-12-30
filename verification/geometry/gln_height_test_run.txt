@@ -1,0 +1,10 @@
+PASS test_import_graph: 6
+PASS test_height_exchange: (12000, 2)
+PASS test_graph_height_scale: 3125
+PASS test_rank_lattice: (4489, 163885)
+PASS test_order_statistics: 36408
+PASS test_binomial_deficit: 6020
+PASS test_pruning: 100
+PASS test_box_model: (500, 1395)
+PASS test_crossing_scaling: 625
+PASS all exact arithmetic and finite-model tests. NOT a Lean replay; geometric existence remains outside these tests.
