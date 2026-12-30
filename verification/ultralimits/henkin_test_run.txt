@@ -1,0 +1,5 @@
+Henkin finite relation pairs: 625
+null-feasible elimination cases: 475
+infeasible pairs with lost root values: 50
+image witness cases: 320
+PASS: finite elimination/witness analogues; not symbolic kernel replay.
