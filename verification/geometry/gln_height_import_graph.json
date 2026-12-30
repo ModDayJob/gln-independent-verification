@@ -1,0 +1,4091 @@
+{
+  "revision": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+  "scope": "Transitive GaussianModel source-module imports (not a compiled declaration graph); Mathlib is an external boundary.",
+  "roots": [
+    {
+      "root": "GaussianModel/Foundations/Graphs/Heights/Main.lean",
+      "files": 87,
+      "lines": 13045
+    },
+    {
+      "root": "GaussianModel/Foundations/Graphs/Basic.lean",
+      "files": 82,
+      "lines": 12845
+    },
+    {
+      "root": "GaussianModel/Foundations/Graphs/Boxes/Main.lean",
+      "files": 98,
+      "lines": 14517
+    },
+    {
+      "root": "GaussianModel/Foundations/Orbits/Bezout.lean",
+      "files": 96,
+      "lines": 14597
+    },
+    {
+      "root": "GaussianModel/Foundations/Orbits/Integrals.lean",
+      "files": 11,
+      "lines": 1467
+    },
+    {
+      "root": "GaussianModel/Foundations/Assembly/RiemannHypothesis.lean",
+      "files": 586,
+      "lines": 82766
+    }
+  ],
+  "scan": {
+    "files": 586,
+    "lines": 82766,
+    "externalImports": [
+      "Mathlib"
+    ],
+    "edges": 1100,
+    "axioms": [
+      [
+        "GaussianModel/Foundations/CategoriesAndStructures/Defs.lean",
+        "constant : IsConstant W"
+      ]
+    ],
+    "sorry": [],
+    "admit": [],
+    "candidates": [],
+    "notes": [
+      "Lexical scan, not a formal parser or kernel axiom audit.",
+      "The regex hit `constant : IsConstant W` is a structure field, not a Lean axiom or constant declaration.",
+      "No literal axiom command, sorry, admit, sorryAx, unsafeCast, native_decide, implemented_by, run_tac, elab, or skipKernelTC detected by the patterns used.",
+      "Mathlib dependencies are not enumerated in the module graph."
+    ]
+  },
+  "modules": {
+    "GaussianModel/Foundations/ArtinReciprocity/CongruenceSubgroup.lean": {
+      "line_count": 155,
+      "imports": [
+        "GaussianModel.Foundations.ArtinReciprocity.HerbrandQuotient"
+      ]
+    },
+    "GaussianModel/Foundations/ArtinReciprocity/Defs.lean": {
+      "line_count": 13,
+      "imports": [
+        "GaussianModel.Foundations.Statement.HeckeRiemannHypothesis"
+      ]
+    },
+    "GaussianModel/Foundations/ArtinReciprocity/DirichletRayClassCharacters.lean": {
+      "line_count": 123,
+      "imports": [
+        "GaussianModel.Foundations.ArtinReciprocity.RayClassGroups",
+        "GaussianModel.Foundations.Hecke.LFunctions.Continuation"
+      ]
+    },
+    "GaussianModel/Foundations/ArtinReciprocity/FirstInequality.lean": {
+      "line_count": 159,
+      "imports": [
+        "GaussianModel.Foundations.ArtinReciprocity.NumbersWithLogarithms",
+        "GaussianModel.Foundations.ArtinReciprocity.RayClassGroups"
+      ]
+    },
+    "GaussianModel/Foundations/ArtinReciprocity/FrobeniusArtinMap.lean": {
+      "line_count": 103,
+      "imports": [
+        "GaussianModel.Foundations.ArtinReciprocity.RayClassGroups"
+      ]
+    },
+    "GaussianModel/Foundations/ArtinReciprocity/HerbrandQuotient.lean": {
+      "line_count": 119,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/ArtinReciprocity/LatticeHerbrandQuotient.lean": {
+      "line_count": 103,
+      "imports": [
+        "GaussianModel.Foundations.ArtinReciprocity.HerbrandQuotient",
+        "GaussianModel.Foundations.ArtinReciprocity.Signs"
+      ]
+    },
+    "GaussianModel/Foundations/ArtinReciprocity/Main.lean": {
+      "line_count": 63,
+      "imports": [
+        "GaussianModel.Foundations.ArtinReciprocity.Defs",
+        "GaussianModel.Foundations.ArtinReciprocity.ProductOfPrimes",
+        "GaussianModel.Foundations.ArtinReciprocity.FirstInequality"
+      ]
+    },
+    "GaussianModel/Foundations/ArtinReciprocity/NumbersWithLogarithms.lean": {
+      "line_count": 245,
+      "imports": [
+        "GaussianModel.Foundations.ArtinReciprocity.CongruenceSubgroup",
+        "GaussianModel.Foundations.ArtinReciprocity.LatticeHerbrandQuotient"
+      ]
+    },
+    "GaussianModel/Foundations/ArtinReciprocity/ProductOfPrimes.lean": {
+      "line_count": 108,
+      "imports": [
+        "GaussianModel.Foundations.ArtinReciprocity.FrobeniusArtinMap",
+        "GaussianModel.Foundations.ArtinReciprocity.DirichletRayClassCharacters"
+      ]
+    },
+    "GaussianModel/Foundations/ArtinReciprocity/RayClassGroups.lean": {
+      "line_count": 138,
+      "imports": [
+        "GaussianModel.Foundations.ArtinReciprocity.Signs"
+      ]
+    },
+    "GaussianModel/Foundations/ArtinReciprocity/Signs.lean": {
+      "line_count": 107,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Assembly/CurveTheorems.lean": {
+      "line_count": 95,
+      "imports": [
+        "GaussianModel.Foundations.Statement.Curves",
+        "GaussianModel.Foundations.Orbits.Main",
+        "GaussianModel.Foundations.CodesAndCurves.CodesAnyClasses",
+        "GaussianModel.Foundations.RiemannRoch.Main",
+        "GaussianModel.Foundations.Limit.Main",
+        "GaussianModel.Foundations.Places.Main",
+        "GaussianModel.Foundations.Sheaves.Main"
+      ]
+    },
+    "GaussianModel/Foundations/Assembly/RiemannHypothesis.lean": {
+      "line_count": 21,
+      "imports": [
+        "GaussianModel.Foundations.Assembly.CurveTheorems",
+        "GaussianModel.Foundations.PlanarCrossing.Main",
+        "GaussianModel.Foundations.Cube.Main",
+        "GaussianModel.Foundations.ChargedBits.Main",
+        "GaussianModel.Foundations.Theta.Main",
+        "GaussianModel.Foundations.MovingDivisors.Main",
+        "GaussianModel.Foundations.Fibres.Main",
+        "GaussianModel.Foundations.Graphs.Main",
+        "GaussianModel.Foundations.Hecke.Main",
+        "GaussianModel.Foundations.CategoriesAndStructures.Example"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/CategoryOfStructure/Abelian.lean": {
+      "line_count": 216,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.CategoryOfStructure.SymmetricFamilies"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/CategoryOfStructure/Axioms.lean": {
+      "line_count": 161,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.CategoryOfStructure.RanksDegreesTorsion",
+        "GaussianModel.Foundations.CategoriesAndStructures.RanksDegreesSlopes",
+        "GaussianModel.Foundations.Sites.PermutationStableClasses"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/CategoryOfStructure/Code.lean": {
+      "line_count": 99,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.CategoryOfStructure.Axioms",
+        "GaussianModel.Foundations.CategoriesAndStructures.Defs",
+        "GaussianModel.Foundations.CategoriesAndStructures.Ideals",
+        "GaussianModel.Foundations.Sheaves.Reduction.TorsionSheaves"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/CategoryOfStructure/Monoidal.lean": {
+      "line_count": 240,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.CategoryOfStructure.Abelian",
+        "GaussianModel.Foundations.CategoriesAndStructures.CategoryOfStructure.ProductOfFamilies"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/CategoryOfStructure/ProductOfFamilies.lean": {
+      "line_count": 126,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.CategoryOfStructure.SymmetricFamilies"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/CategoryOfStructure/RanksDegreesTorsion.lean": {
+      "line_count": 115,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.CategoryOfStructure.Monoidal",
+        "GaussianModel.Foundations.Statement.Category"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/CategoryOfStructure/SymmetricFamilies.lean": {
+      "line_count": 196,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.CategoryOfStructure.SymmetricSequences",
+        "GaussianModel.Foundations.Sheaves.Slopes.Product"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/CategoryOfStructure/SymmetricSequences.lean": {
+      "line_count": 209,
+      "imports": [
+        "GaussianModel.Foundations.Sites.Supports"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/Codes.lean": {
+      "line_count": 124,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.StructureOfCategory",
+        "GaussianModel.Foundations.CategoriesAndStructures.Defs",
+        "GaussianModel.Foundations.Limit.Extensions"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/Constants.lean": {
+      "line_count": 97,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.Codes"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/Defs.lean": {
+      "line_count": 34,
+      "imports": [
+        "GaussianModel.Foundations.Statement.Category",
+        "GaussianModel.Foundations.Defs.Code"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/DegreesFromCharts.lean": {
+      "line_count": 235,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.Ideals"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/Elements.lean": {
+      "line_count": 234,
+      "imports": [
+        "GaussianModel.Foundations.Classes.DirectSums",
+        "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/Example.lean": {
+      "line_count": 13,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.Main",
+        "GaussianModel.Foundations.Theta.Main"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/Ideals.lean": {
+      "line_count": 138,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.TensorProduct",
+        "GaussianModel.Foundations.Defs.TensorSubobjectAxioms"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/InfiniteProduct.lean": {
+      "line_count": 233,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.SymmetricCoherence",
+        "GaussianModel.Foundations.CategoriesAndStructures.DegreesFromCharts",
+        "GaussianModel.Foundations.Ultralimits.Completeness"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/Main.lean": {
+      "line_count": 44,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.Constants",
+        "GaussianModel.Foundations.CategoriesAndStructures.CategoryOfStructure.Code",
+        "GaussianModel.Foundations.Limit.Main",
+        "GaussianModel.Foundations.Sheaves.Main",
+        "GaussianModel.Foundations.Sheaves.Reduction.Primes"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/RanksDegreesSlopes.lean": {
+      "line_count": 270,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.Elements",
+        "GaussianModel.Foundations.Statement.Category",
+        "GaussianModel.Foundations.Ultralimits.Quotient"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/StructureOfCategory.lean": {
+      "line_count": 229,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.InfiniteProduct",
+        "GaussianModel.Foundations.Sites.Supports",
+        "GaussianModel.Foundations.Limit.IncompleteModels"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/SymmetricCoherence.lean": {
+      "line_count": 143,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.TensorProduct"
+      ]
+    },
+    "GaussianModel/Foundations/CategoriesAndStructures/TensorProduct.lean": {
+      "line_count": 308,
+      "imports": [
+        "GaussianModel.Foundations.CategoriesAndStructures.RanksDegreesSlopes"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/ApproximateActions.lean": {
+      "line_count": 90,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.Covariances",
+        "GaussianModel.Foundations.ChargedBits.RingActionGraphs"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/Automorphisms.lean": {
+      "line_count": 93,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.RingActionGraphs",
+        "GaussianModel.Foundations.Slopes.Degree"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/Charge.lean": {
+      "line_count": 217,
+      "imports": [
+        "GaussianModel.Foundations.Flag.Opposite",
+        "GaussianModel.Foundations.Sites.Independence",
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/ChargeProjections.lean": {
+      "line_count": 174,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.InitialAction",
+        "GaussianModel.Foundations.ChargedBits.SitePermutations",
+        "GaussianModel.Foundations.Flag.Opposite"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/Conditioning.lean": {
+      "line_count": 197,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.NamesAndMerits",
+        "GaussianModel.Foundations.ChargedBits.TiltedPieces"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/Covariances.lean": {
+      "line_count": 107,
+      "imports": [
+        "GaussianModel.Foundations.Sites.Supports",
+        "GaussianModel.Foundations.ChargedBits.NearlyNonpositiveDegrees"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/Defs.lean": {
+      "line_count": 43,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.LargeMatrices",
+        "GaussianModel.Foundations.Defs.FactorExchange",
+        "GaussianModel.Foundations.Flag.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/ExtremalAction.lean": {
+      "line_count": 91,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.NamesAndMerits",
+        "GaussianModel.Foundations.ChargedBits.OptimalDegree",
+        "GaussianModel.Foundations.Ultralimits.Sites"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/HiddenVariables.lean": {
+      "line_count": 176,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.SlopeSpread"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/InitialAction.lean": {
+      "line_count": 41,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/LargeMatrices.lean": {
+      "line_count": 100,
+      "imports": [
+        "GaussianModel.Foundations.Defs.Code"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/LexicographicMaximum.lean": {
+      "line_count": 108,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/Main.lean": {
+      "line_count": 155,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.OperatorRelations"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/NamesAndMerits.lean": {
+      "line_count": 192,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.ApproximateActions",
+        "GaussianModel.Foundations.ChargedBits.Tilt",
+        "GaussianModel.Foundations.ChargedBits.LexicographicMaximum"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/NearlyNonpositiveDegrees.lean": {
+      "line_count": 157,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.Height",
+        "GaussianModel.Foundations.Classes.Metric"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/OperatorRelations.lean": {
+      "line_count": 137,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.ChargeProjections",
+        "GaussianModel.Foundations.ChargedBits.HiddenVariables",
+        "GaussianModel.Foundations.ChargedBits.Charge"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/OptimalDegree.lean": {
+      "line_count": 106,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.NearlyNonpositiveDegrees",
+        "GaussianModel.Foundations.Ultralimits.Completeness"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/PreservedSubspaces.lean": {
+      "line_count": 136,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.Conditioning",
+        "GaussianModel.Foundations.ChargedBits.ExtremalAction"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/ProductSlopes.lean": {
+      "line_count": 136,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.Tilt",
+        "GaussianModel.Foundations.ChargedBits.ApproximateActions"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/RingActionGraphs.lean": {
+      "line_count": 143,
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Completeness",
+        "GaussianModel.Foundations.Ultralimits.SubquotientRank"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/SitePermutations.lean": {
+      "line_count": 152,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.Automorphisms",
+        "GaussianModel.Foundations.ChargedBits.PreservedSubspaces",
+        "GaussianModel.Foundations.Classes.GeneratedClasses"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/SlopeSpread.lean": {
+      "line_count": 87,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.PreservedSubspaces",
+        "GaussianModel.Foundations.ChargedBits.ProductSlopes"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/Tilt.lean": {
+      "line_count": 212,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.HarderNarasimhanSteps",
+        "GaussianModel.Foundations.ChargedBits.NearlyNonpositiveDegrees"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/TiltedPieces.lean": {
+      "line_count": 186,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.ApproximateActions",
+        "GaussianModel.Foundations.ChargedBits.Tilt"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/Countable.lean": {
+      "line_count": 93,
+      "imports": [
+        "GaussianModel.Foundations.Classes.GeneratedClasses",
+        "GaussianModel.Foundations.Classes.DirectSums"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/DirectSums.lean": {
+      "line_count": 236,
+      "imports": [
+        "GaussianModel.Foundations.Classes.IntegerMatrices"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/Extension.lean": {
+      "line_count": 187,
+      "imports": [
+        "GaussianModel.Foundations.Classes.NormalForm"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/GeneratedClasses.lean": {
+      "line_count": 171,
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/GraphMaps.lean": {
+      "line_count": 233,
+      "imports": [
+        "GaussianModel.Foundations.Classes.LinearRelations"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/IntegerMatrices.lean": {
+      "line_count": 103,
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/LinearEmbeddings.lean": {
+      "line_count": 35,
+      "imports": [
+        "GaussianModel.Foundations.Classes.PartialEmbeddings",
+        "GaussianModel.Foundations.Ultralimits.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/LinearRelations.lean": {
+      "line_count": 151,
+      "imports": [
+        "GaussianModel.Foundations.Classes.PartialEmbeddings"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/Main.lean": {
+      "line_count": 5,
+      "imports": [
+        "GaussianModel.Foundations.Classes.Countable",
+        "GaussianModel.Foundations.Classes.Extension",
+        "GaussianModel.Foundations.Classes.LinearEmbeddings",
+        "GaussianModel.Foundations.Classes.Transport"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/Metric.lean": {
+      "line_count": 109,
+      "imports": [
+        "GaussianModel.Foundations.Classes.DirectSums",
+        "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/NormalForm.lean": {
+      "line_count": 96,
+      "imports": [
+        "GaussianModel.Foundations.Classes.LinearRelations"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/PartialEmbeddings.lean": {
+      "line_count": 154,
+      "imports": [
+        "GaussianModel.Foundations.Classes.GeneratedClasses",
+        "GaussianModel.Foundations.Classes.Metric"
+      ]
+    },
+    "GaussianModel/Foundations/Classes/Transport.lean": {
+      "line_count": 144,
+      "imports": [
+        "GaussianModel.Foundations.Classes.GraphMaps"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/CellsAndCentres.lean": {
+      "line_count": 98,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/CodesAnyClasses.lean": {
+      "line_count": 178,
+      "imports": [
+        "GaussianModel.Foundations.Defs.GeneralCode",
+        "GaussianModel.Foundations.CodesAndCurves.Main"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/CodesGiveCurves.lean": {
+      "line_count": 22,
+      "imports": [
+        "GaussianModel.Foundations.Curve.GenericPoint",
+        "GaussianModel.Foundations.Defs.Code",
+        "GaussianModel.Foundations.Defs.FactorExchange",
+        "GaussianModel.Foundations.CodesAndCurves.Defs",
+        "GaussianModel.Foundations.Limit.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/Defs.lean": {
+      "line_count": 66,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.Length",
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/Growth/CongruenceBundle.lean": {
+      "line_count": 135,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.Growth.Count",
+        "GaussianModel.Foundations.Sheaves.MonoidAction",
+        "GaussianModel.Foundations.Sheaves.Slopes.Steps",
+        "GaussianModel.Foundations.Sheaves.Reduction.Length"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/Growth/Count.lean": {
+      "line_count": 90,
+      "imports": [
+        "GaussianModel.Foundations.Sites.Words"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/Growth/Image.lean": {
+      "line_count": 111,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.Growth.CongruenceBundle",
+        "GaussianModel.Foundations.Sheaves.Slopes.Product"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/Growth/Main.lean": {
+      "line_count": 48,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.Growth.Image",
+        "GaussianModel.Foundations.CodesAndCurves.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/Length.lean": {
+      "line_count": 117,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Reduction.Length",
+        "GaussianModel.Foundations.Sheaves.Reduction.Main",
+        "GaussianModel.Foundations.Sheaves.Main"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/Main.lean": {
+      "line_count": 58,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.CodesGiveCurves",
+        "GaussianModel.Foundations.CodesAndCurves.RescaledCodeLimit",
+        "GaussianModel.Foundations.CodesAndCurves.Points",
+        "GaussianModel.Foundations.CodesAndCurves.Growth.Main",
+        "GaussianModel.Foundations.RiemannRoch.Statement",
+        "GaussianModel.Foundations.Limit.Main",
+        "GaussianModel.Foundations.Places.Main"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/Points.lean": {
+      "line_count": 89,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.RichnessConsequences",
+        "GaussianModel.Foundations.CodesAndCurves.PurePlaces",
+        "GaussianModel.Foundations.Curve.GenericPointExistence",
+        "GaussianModel.Foundations.RiemannRoch.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/PrimeEquidistribution.lean": {
+      "line_count": 39,
+      "imports": [
+        "GaussianModel.Foundations.Defs.Code"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/PurePlaces.lean": {
+      "line_count": 86,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.CellsAndCentres",
+        "GaussianModel.Foundations.Places.Values"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/RescaledCodeLimit.lean": {
+      "line_count": 45,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.RichCodes"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/RichCodes.lean": {
+      "line_count": 130,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.RichnessLimit",
+        "GaussianModel.Foundations.CodesAndCurves.Translation"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/RichnessConsequences.lean": {
+      "line_count": 72,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.CellsAndCentres",
+        "GaussianModel.Foundations.Classes.Metric"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/RichnessLimit.lean": {
+      "line_count": 118,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.CellsAndCentres",
+        "GaussianModel.Foundations.Limit.Basic",
+        "GaussianModel.Foundations.Sites.Supports"
+      ]
+    },
+    "GaussianModel/Foundations/CodesAndCurves/Translation.lean": {
+      "line_count": 182,
+      "imports": [
+        "GaussianModel.Foundations.CodesAndCurves.CellsAndCentres",
+        "GaussianModel.Foundations.CodesAndCurves.PrimeEquidistribution",
+        "GaussianModel.Foundations.Classes.Metric"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ApproximateSpans/BohrTransference.lean": {
+      "line_count": 191,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.ApproximateSpans"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ApproximateSpans/TensorProduct.lean": {
+      "line_count": 48,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.Ladders.Defs",
+        "GaussianModel.Foundations.CostComplexityMeasures.ApproximateSpans.BohrTransference"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/AuxiliaryRegisters/FunnelsWithGap.lean": {
+      "line_count": 204,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.Ladders.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/AuxiliaryRegisters/Main.lean": {
+      "line_count": 113,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.AuxiliaryRegisters.SingleStep"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/AuxiliaryRegisters/SingleStep.lean": {
+      "line_count": 243,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.AuxiliaryRegisters.FunnelsWithGap"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/ArrayFamilies.lean": {
+      "line_count": 152,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.Expansion",
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.ModerateNumbers"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/AuxiliaryRegisters.lean": {
+      "line_count": 132,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.ArrayFamilies"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/Expansion.lean": {
+      "line_count": 218,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.Ladders.Basic",
+        "GaussianModel.Foundations.CostComplexityMeasures.ApproximateSpans.TensorProduct"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/FixedParameterComplexity.lean": {
+      "line_count": 185,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.AuxiliaryRegisters"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/FunnelDirectSums.lean": {
+      "line_count": 152,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.RegisterMatrices",
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.TriangularBlocks"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/GatesAndShifts.lean": {
+      "line_count": 260,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.RegisterMatrices",
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.ProductFormula"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/IntegerArrayCostShort.lean": {
+      "line_count": 127,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.ProductFormula"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/LargeNumbers.lean": {
+      "line_count": 135,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.FixedParameterComplexity"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/LimitingComplexity.lean": {
+      "line_count": 257,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.GatesAndShifts",
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.FunnelDirectSums",
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.RegisterSizes"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/MergingBound.lean": {
+      "line_count": 129,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.LimitingComplexity"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/ModerateNumbers.lean": {
+      "line_count": 201,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/ProductFormula.lean": {
+      "line_count": 177,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.LargeNumbers",
+        "GaussianModel.Foundations.CostComplexityMeasures.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/RegisterMatrices.lean": {
+      "line_count": 102,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.LargeNumbers"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/RegisterSizes.lean": {
+      "line_count": 118,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.ThreeShears"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/ThreeShears.lean": {
+      "line_count": 118,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.IntegerArrayCostShort",
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.RegisterMatrices"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/TriangularBlocks.lean": {
+      "line_count": 140,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.LargeNumbers"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/Defs.lean": {
+      "line_count": 133,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/Ladders/Basic.lean": {
+      "line_count": 242,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.Ladders.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/Ladders/Defs.lean": {
+      "line_count": 87,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/Main.lean": {
+      "line_count": 30,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.MergingBound",
+        "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.Main",
+        "GaussianModel.Foundations.CostComplexityMeasures.AuxiliaryRegisters.Main"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/ArrayNetworks.lean": {
+      "line_count": 175,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.ZeroOneArrays"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/Constructions.lean": {
+      "line_count": 284,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.ArrayNetworks",
+        "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.FunctionalExistence"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/CycleNetworks.lean": {
+      "line_count": 201,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.ArrayNetworks",
+        "GaussianModel.Foundations.CostComplexityMeasures.Ladders.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/FreeMerging.lean": {
+      "line_count": 164,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.FunctionalComparison"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/FunctionalComparison.lean": {
+      "line_count": 234,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.CycleNetworks",
+        "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.Constructions"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/FunctionalExistence.lean": {
+      "line_count": 224,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/Main.lean": {
+      "line_count": 118,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.MainTheorem"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/MainTheorem.lean": {
+      "line_count": 136,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.FreeMerging",
+        "GaussianModel.Foundations.CostComplexityMeasures.ApproximateSpans.BohrTransference"
+      ]
+    },
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/ZeroOneArrays.lean": {
+      "line_count": 165,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Centre/ConstantLengths.lean": {
+      "line_count": 221,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Centre.LocalLength",
+        "GaussianModel.Foundations.Cube.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Centre/LatticeBuilding.lean": {
+      "line_count": 207,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Centre/Layer.lean": {
+      "line_count": 146,
+      "imports": [
+        "GaussianModel.Foundations.Cube.RingAction",
+        "GaussianModel.Foundations.Ultralimits.Completeness"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Centre/LocalLength.lean": {
+      "line_count": 158,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Centre.ShortLattices"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Centre/LocalModules.lean": {
+      "line_count": 136,
+      "imports": [
+        "GaussianModel.Foundations.Cube.RankSpaces.DefinableLattices",
+        "GaussianModel.Foundations.Cube.Volumes.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Centre/Main.lean": {
+      "line_count": 164,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Centre.Layer",
+        "GaussianModel.Foundations.Cube.Centre.ConstantLengths",
+        "GaussianModel.Foundations.Cube.Centre.ViewFromLattice"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Centre/ShortLattices.lean": {
+      "line_count": 259,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Centre.LocalModules",
+        "GaussianModel.Foundations.Cube.Centre.LatticeBuilding"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Centre/ViewFromLattice.lean": {
+      "line_count": 235,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Centre.LatticeBuilding",
+        "GaussianModel.Foundations.Flag.Integrals",
+        "GaussianModel.Foundations.Flag.Subquotient"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Defs.lean": {
+      "line_count": 45,
+      "imports": [
+        "GaussianModel.Foundations.Cube.RingAction",
+        "GaussianModel.Foundations.Cube.Height.Defs",
+        "GaussianModel.Foundations.Cube.Volumes.Defs",
+        "GaussianModel.Foundations.Flag.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Height/ConstantGauge.lean": {
+      "line_count": 213,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Height.Gauge"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Height/DefinableSubspaces.lean": {
+      "line_count": 244,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Height.ConstantGauge",
+        "GaussianModel.Foundations.Cube.RingAction"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Height/Defs.lean": {
+      "line_count": 42,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Height/Gauge.lean": {
+      "line_count": 214,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Height.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Height/InvariantMean.lean": {
+      "line_count": 60,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Volumes.ConvexDuality"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Height/LocalDegrees.lean": {
+      "line_count": 216,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Height.DefinableSubspaces"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Height/Main.lean": {
+      "line_count": 137,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Height.LocalDegrees",
+        "GaussianModel.Foundations.Cube.Height.InvariantMean"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/AdmissibleCoefficients.lean": {
+      "line_count": 162,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.LargeMatrices",
+        "GaussianModel.Foundations.CostComplexityMeasures.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/CubeAxes.lean": {
+      "line_count": 134,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Defs",
+        "GaussianModel.Foundations.Flag.EuclideanFlags",
+        "GaussianModel.Foundations.ChargedBits.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/DefinableSubspaces.lean": {
+      "line_count": 149,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Height.Main",
+        "GaussianModel.Foundations.Cube.InfinitelyManySites.DegreeLimits"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/DegreeLimits.lean": {
+      "line_count": 254,
+      "imports": [
+        "GaussianModel.Foundations.Defs.TensorSubobjectAxioms",
+        "GaussianModel.Foundations.Ultralimits.Completeness"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/FiniteStage.lean": {
+      "line_count": 84,
+      "imports": [
+        "GaussianModel.Foundations.Cube.InfinitelyManySites.DefinableSubspaces",
+        "GaussianModel.Foundations.Cube.InfinitelyManySites.AdmissibleCoefficients",
+        "GaussianModel.Foundations.Cube.InfinitelyManySites.CubeAxes",
+        "GaussianModel.Foundations.Cube.InfinitelyManySites.OperatorLimits",
+        "GaussianModel.Foundations.ChargedBits.InitialAction"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/FlagLimits.lean": {
+      "line_count": 57,
+      "imports": [
+        "GaussianModel.Foundations.Flag.Limit",
+        "GaussianModel.Foundations.Ultralimits.Completeness"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/Main.lean": {
+      "line_count": 194,
+      "imports": [
+        "GaussianModel.Foundations.Cube.InfinitelyManySites.FiniteStage",
+        "GaussianModel.Foundations.Cube.InfinitelyManySites.FlagLimits"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/OperatorLimits.lean": {
+      "line_count": 112,
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Completeness"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Main.lean": {
+      "line_count": 15,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.Main",
+        "GaussianModel.Foundations.Cube.Volumes.Main",
+        "GaussianModel.Foundations.Cube.Centre.Main",
+        "GaussianModel.Foundations.Cube.InfinitelyManySites.Main"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/RankSpaces/Basic.lean": {
+      "line_count": 202,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/RankSpaces/DefinableLattices.lean": {
+      "line_count": 238,
+      "imports": [
+        "GaussianModel.Foundations.Cube.RankSpaces.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/RankSpaces/RankLattices.lean": {
+      "line_count": 108,
+      "imports": [
+        "GaussianModel.Foundations.Cube.RankSpaces.DefinableLattices",
+        "GaussianModel.Foundations.LinearAlgebra.Lattice"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/RingAction.lean": {
+      "line_count": 86,
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Volumes/Basic.lean": {
+      "line_count": 218,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Volumes.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Volumes/Compactness.lean": {
+      "line_count": 208,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Volumes.MaximumOfRanks"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Volumes/ConvexDuality.lean": {
+      "line_count": 171,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Volumes/Defs.lean": {
+      "line_count": 59,
+      "imports": [
+        "GaussianModel.Foundations.CostComplexityMeasures.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Volumes/LatticeSquare.lean": {
+      "line_count": 101,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Volumes.Rank",
+        "GaussianModel.Foundations.Cube.RankSpaces.RankLattices",
+        "GaussianModel.Foundations.Flag.TriangleInequality"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Volumes/Main.lean": {
+      "line_count": 154,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Volumes.SwapDisplacement"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Volumes/MaximumOfRanks.lean": {
+      "line_count": 150,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Volumes.Rank",
+        "GaussianModel.Foundations.Cube.Volumes.ConvexDuality"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Volumes/Rank.lean": {
+      "line_count": 265,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Volumes.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Volumes/RiemannSums.lean": {
+      "line_count": 67,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Cube/Volumes/SwapDisplacement.lean": {
+      "line_count": 201,
+      "imports": [
+        "GaussianModel.Foundations.Cube.Volumes.Compactness",
+        "GaussianModel.Foundations.Cube.Volumes.RiemannSums",
+        "GaussianModel.Foundations.Cube.Volumes.LatticeSquare"
+      ]
+    },
+    "GaussianModel/Foundations/Curve/Defs.lean": {
+      "line_count": 70,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Defs",
+        "GaussianModel.Foundations.Places.Defs",
+        "GaussianModel.Foundations.Classes.Main",
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel/Foundations/Curve/GenericPoint.lean": {
+      "line_count": 109,
+      "imports": [
+        "GaussianModel.Foundations.Curve.Translation"
+      ]
+    },
+    "GaussianModel/Foundations/Curve/GenericPointExistence.lean": {
+      "line_count": 100,
+      "imports": [
+        "GaussianModel.Foundations.Curve.GenericPoint",
+        "GaussianModel.Foundations.Places.Values"
+      ]
+    },
+    "GaussianModel/Foundations/Curve/PurePlaces.lean": {
+      "line_count": 104,
+      "imports": [
+        "GaussianModel.Foundations.Curve.GenericPointExistence"
+      ]
+    },
+    "GaussianModel/Foundations/Curve/Translation.lean": {
+      "line_count": 110,
+      "imports": [
+        "GaussianModel.Foundations.Curve.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Defs/Code.lean": {
+      "line_count": 52,
+      "imports": [
+        "GaussianModel.Foundations.Defs.TensorSubobjectAxioms",
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel/Foundations/Defs/FactorExchange.lean": {
+      "line_count": 12,
+      "imports": [
+        "GaussianModel.Foundations.Defs.TensorSubobjectAxioms"
+      ]
+    },
+    "GaussianModel/Foundations/Defs/GeneralCode.lean": {
+      "line_count": 25,
+      "imports": [
+        "GaussianModel.Foundations.Defs.Code"
+      ]
+    },
+    "GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean": {
+      "line_count": 108,
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/BoundedWidth.lean": {
+      "line_count": 158,
+      "imports": [
+        "GaussianModel.Foundations.Fibres.LeadingCoefficients",
+        "GaussianModel.Foundations.Fibres.Vanishing"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/Defs.lean": {
+      "line_count": 86,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.Defs",
+        "GaussianModel.Foundations.Fibres.FlatFamilies",
+        "GaussianModel.Foundations.Fibres.Point"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/EnoughSections.lean": {
+      "line_count": 107,
+      "imports": [
+        "GaussianModel.Foundations.Fibres.SortedChains"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/FlatFamilies.lean": {
+      "line_count": 202,
+      "imports": [
+        "GaussianModel.Foundations.Sites.Independence",
+        "GaussianModel.Foundations.Classes.Metric"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/LeadingCoefficients.lean": {
+      "line_count": 161,
+      "imports": [
+        "GaussianModel.Foundations.Fibres.Defs",
+        "GaussianModel.Foundations.Fibres.PlacesAsConstants",
+        "GaussianModel.Foundations.Fibres.Words"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/Main.lean": {
+      "line_count": 118,
+      "imports": [
+        "GaussianModel.Foundations.Fibres.BoundedWidth",
+        "GaussianModel.Foundations.Fibres.Overlap"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/Overlap.lean": {
+      "line_count": 183,
+      "imports": [
+        "GaussianModel.Foundations.Fibres.Defs",
+        "GaussianModel.Foundations.Fibres.EnoughSections",
+        "GaussianModel.Foundations.MovingDivisors.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/Packings.lean": {
+      "line_count": 47,
+      "imports": [
+        "GaussianModel.Foundations.Fibres.Point",
+        "GaussianModel.Foundations.Sites.Packing",
+        "GaussianModel.Foundations.Sites.Words"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/PlacesAsConstants.lean": {
+      "line_count": 93,
+      "imports": [
+        "GaussianModel.Foundations.Fibres.SortedChains",
+        "GaussianModel.Foundations.MovingDivisors.Basic",
+        "GaussianModel.Foundations.Sheaves.Slopes.Product"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/Point.lean": {
+      "line_count": 140,
+      "imports": [
+        "GaussianModel.Foundations.Sites.Independence",
+        "GaussianModel.Foundations.Classes.PartialEmbeddings"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/SortedChains.lean": {
+      "line_count": 130,
+      "imports": [
+        "GaussianModel.Foundations.Fibres.Packings",
+        "GaussianModel.Foundations.Fibres.FlatFamilies",
+        "GaussianModel.Foundations.RiemannRoch.Basic",
+        "GaussianModel.Foundations.Slopes.FiniteProducts"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/Vanishing.lean": {
+      "line_count": 144,
+      "imports": [
+        "GaussianModel.Foundations.Fibres.PlacesAsConstants",
+        "GaussianModel.Foundations.Fibres.Words"
+      ]
+    },
+    "GaussianModel/Foundations/Fibres/Words.lean": {
+      "line_count": 142,
+      "imports": [
+        "GaussianModel.Foundations.Fibres.FlatFamilies",
+        "GaussianModel.Foundations.Sites.Words"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/CompleteLattice.lean": {
+      "line_count": 46,
+      "imports": [
+        "GaussianModel.Foundations.Flag.MonotoneFunctions"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/Defs.lean": {
+      "line_count": 85,
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Lattice"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/EuclideanFlags.lean": {
+      "line_count": 150,
+      "imports": [
+        "GaussianModel.Foundations.Flag.Subquotient"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/Integrals.lean": {
+      "line_count": 209,
+      "imports": [
+        "GaussianModel.Foundations.Flag.MonotoneFunctions"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/JointLaw.lean": {
+      "line_count": 197,
+      "imports": [
+        "GaussianModel.Foundations.Flag.Defs",
+        "GaussianModel.Foundations.Flag.Tails"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/Limit.lean": {
+      "line_count": 234,
+      "imports": [
+        "GaussianModel.Foundations.Flag.Steps",
+        "GaussianModel.Foundations.Flag.Subquotient"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/Map.lean": {
+      "line_count": 216,
+      "imports": [
+        "GaussianModel.Foundations.Flag.Integrals"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/MonotoneFunctions.lean": {
+      "line_count": 217,
+      "imports": [
+        "GaussianModel.Foundations.Flag.JointLaw"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/Opposite.lean": {
+      "line_count": 75,
+      "imports": [
+        "GaussianModel.Foundations.Flag.Steps",
+        "GaussianModel.Foundations.Flag.TriangleInequality",
+        "GaussianModel.Foundations.Flag.EuclideanFlags"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/Steps.lean": {
+      "line_count": 141,
+      "imports": [
+        "GaussianModel.Foundations.Flag.CompleteLattice"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/Subquotient.lean": {
+      "line_count": 147,
+      "imports": [
+        "GaussianModel.Foundations.Flag.Sum"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/Sum.lean": {
+      "line_count": 198,
+      "imports": [
+        "GaussianModel.Foundations.Flag.CompleteLattice",
+        "GaussianModel.Foundations.Flag.Map"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/Tails.lean": {
+      "line_count": 161,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Flag/TriangleInequality.lean": {
+      "line_count": 123,
+      "imports": [
+        "GaussianModel.Foundations.Flag.Subquotient"
+      ]
+    },
+    "GaussianModel/Foundations/Flow/Constructions.lean": {
+      "line_count": 245,
+      "imports": [
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel/Foundations/Flow/Defs.lean": {
+      "line_count": 136,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Flow/HaarVolume.lean": {
+      "line_count": 98,
+      "imports": [
+        "GaussianModel.Foundations.Flow.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Flow/LieNoSmallSubgroups.lean": {
+      "line_count": 48,
+      "imports": [
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Basic.lean": {
+      "line_count": 66,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.SubspaceDrift"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/AdditiveContent.lean": {
+      "line_count": 127,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.Profile"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/BoxRules.lean": {
+      "line_count": 137,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.AdditiveContent"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/BoxSymmetries.lean": {
+      "line_count": 118,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.ChineseRemainder",
+        "GaussianModel.Foundations.Graphs.Boxes.FactorExchange",
+        "GaussianModel.Foundations.Graphs.Boxes.LimitFormula",
+        "GaussianModel.Foundations.Graphs.SubspaceDrift"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/BumpSymmetry.lean": {
+      "line_count": 28,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.ThinBoxBounds",
+        "GaussianModel.Foundations.Graphs.Bump"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/Castelnuovo.lean": {
+      "line_count": 67,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.ThinBoxBounds"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/ChineseRemainder.lean": {
+      "line_count": 108,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.SheavesOnSquare",
+        "GaussianModel.Foundations.Curve.PurePlaces"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/FactorExchange.lean": {
+      "line_count": 110,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.SheavesOnSquare",
+        "GaussianModel.Foundations.Curve.PurePlaces"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/LevelLimits.lean": {
+      "line_count": 79,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.ThinBoxBounds"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/LimitFormula.lean": {
+      "line_count": 212,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.LimitFunction"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/LimitFunction.lean": {
+      "line_count": 135,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.BoxRules"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/Main.lean": {
+      "line_count": 113,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.QuantileSheaves",
+        "GaussianModel.Foundations.Graphs.Boxes.Castelnuovo"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/Nakayama.lean": {
+      "line_count": 124,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Excess"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/Profile.lean": {
+      "line_count": 123,
+      "imports": [
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/QuantileSheaves.lean": {
+      "line_count": 135,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.BoxSymmetries",
+        "GaussianModel.Foundations.Graphs.Boxes.SliceFormulas",
+        "GaussianModel.Foundations.Graphs.Boxes.Sorting",
+        "GaussianModel.Foundations.Graphs.Boxes.LevelLimits",
+        "GaussianModel.Foundations.Graphs.Boxes.BumpSymmetry",
+        "GaussianModel.Foundations.Graphs.Basic",
+        "GaussianModel.Foundations.MovingDivisors.RegularDivisors.Quantile"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/SheavesOnSquare.lean": {
+      "line_count": 133,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.Nakayama",
+        "GaussianModel.Foundations.MovingDivisors.Sheaf",
+        "GaussianModel.Foundations.MovingDivisors.Vanishing",
+        "GaussianModel.Foundations.RiemannRoch.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/SliceFormulas.lean": {
+      "line_count": 117,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.FactorExchange"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/Sorting.lean": {
+      "line_count": 83,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.Nakayama",
+        "GaussianModel.Foundations.Places.Basic",
+        "GaussianModel.Foundations.Places.WordSheaves",
+        "GaussianModel.Foundations.Sites.Words"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Boxes/ThinBoxBounds.lean": {
+      "line_count": 110,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.LimitFormula"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Bump.lean": {
+      "line_count": 192,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Boxes.Profile"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/CodeModulus.lean": {
+      "line_count": 138,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.OrderScale",
+        "GaussianModel.Foundations.Graphs.SubspaceDrift"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Defs.lean": {
+      "line_count": 126,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.Defs",
+        "GaussianModel.Foundations.RiemannRoch.Basic",
+        "GaussianModel.Foundations.Graphs.Excess",
+        "GaussianModel.Foundations.Graphs.Bump",
+        "GaussianModel.Foundations.Graphs.Boxes.ThinBoxBounds"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/DivisorKernels.lean": {
+      "line_count": 172,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Defs",
+        "GaussianModel.Foundations.MovingDivisors.Basic",
+        "GaussianModel.Foundations.Curve.PurePlaces"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Excess.lean": {
+      "line_count": 148,
+      "imports": [
+        "GaussianModel.Foundations.Places.Values",
+        "GaussianModel.Foundations.Places.Length"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Heights/Binomial.lean": {
+      "line_count": 130,
+      "imports": [
+        "GaussianModel.Foundations.Sites.Binomial"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Heights/Defs.lean": {
+      "line_count": 64,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Heights.WordsCutDivisor",
+        "GaussianModel.Foundations.Graphs.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Heights/KernelHeight.lean": {
+      "line_count": 122,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Heights.SpanSheaves",
+        "GaussianModel.Foundations.Graphs.Heights.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Heights/Main.lean": {
+      "line_count": 30,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Heights.KernelHeight"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Heights/OrderStatistics.lean": {
+      "line_count": 149,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Heights.Binomial",
+        "GaussianModel.Foundations.Places.WordSheaves"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Heights/Pruning.lean": {
+      "line_count": 133,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Heights.PruningInduction",
+        "GaussianModel.Foundations.Slopes.TensorSlopes02",
+        "GaussianModel.Foundations.Sites.Words"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Heights/PruningInduction.lean": {
+      "line_count": 124,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.MonoidAction"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Heights/Relations.lean": {
+      "line_count": 108,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.TensorSlopes02",
+        "GaussianModel.Foundations.Sheaves.MonoidAction"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Heights/Sections.lean": {
+      "line_count": 169,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Heights.Relations",
+        "GaussianModel.Foundations.RiemannRoch.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Heights/SpanSheaves.lean": {
+      "line_count": 126,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Heights.Sections",
+        "GaussianModel.Foundations.Graphs.Heights.Pruning",
+        "GaussianModel.Foundations.Graphs.Heights.Words",
+        "GaussianModel.Foundations.Places.Tail"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Heights/Words.lean": {
+      "line_count": 71,
+      "imports": [
+        "GaussianModel.Foundations.Places.WordSheaves",
+        "GaussianModel.Foundations.Sites.Words"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Heights/WordsCutDivisor.lean": {
+      "line_count": 110,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Heights.OrderStatistics",
+        "GaussianModel.Foundations.Graphs.Heights.Words",
+        "GaussianModel.Foundations.Places.Length"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/IsolatedCode.lean": {
+      "line_count": 127,
+      "imports": [
+        "GaussianModel.Foundations.Fibres.Defs",
+        "GaussianModel.Foundations.Curve.PurePlaces",
+        "GaussianModel.Foundations.Places.Basic",
+        "GaussianModel.Foundations.RiemannRoch.Regular",
+        "GaussianModel.Foundations.Graphs.Excess"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Main.lean": {
+      "line_count": 36,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Thickness",
+        "GaussianModel.Foundations.Graphs.Basic",
+        "GaussianModel.Foundations.Graphs.TranslationDegree",
+        "GaussianModel.Foundations.Graphs.Heights.Main",
+        "GaussianModel.Foundations.Graphs.Boxes.Main"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Normalisation.lean": {
+      "line_count": 136,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.OrderScale",
+        "GaussianModel.Foundations.Graphs.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/OrderRatios.lean": {
+      "line_count": 116,
+      "imports": [
+        "GaussianModel.Foundations.Places.Tail"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/OrderScale.lean": {
+      "line_count": 211,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.SingleSheet",
+        "GaussianModel.Foundations.Graphs.IsolatedCode"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/ProfileDivisors.lean": {
+      "line_count": 156,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.OrderScale",
+        "GaussianModel.Foundations.Graphs.DivisorKernels"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/RatiosOfOrders.lean": {
+      "line_count": 186,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.OrderRatios",
+        "GaussianModel.Foundations.Sheaves.ExactTensor",
+        "GaussianModel.Foundations.Classes.PartialEmbeddings"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/SingleSheet.lean": {
+      "line_count": 130,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.RatiosOfOrders",
+        "GaussianModel.Foundations.MovingDivisors.Basic",
+        "GaussianModel.Foundations.Curve.PurePlaces"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/SubspaceDrift.lean": {
+      "line_count": 256,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.DivisorKernels"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/Thickness.lean": {
+      "line_count": 15,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Normalisation",
+        "GaussianModel.Foundations.Graphs.ProfileDivisors",
+        "GaussianModel.Foundations.Graphs.CodeModulus"
+      ]
+    },
+    "GaussianModel/Foundations/Graphs/TranslationDegree.lean": {
+      "line_count": 180,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.SubspaceDrift",
+        "GaussianModel.Foundations.Slopes.TensorSlopes02"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/AverageLowerBound.lean": {
+      "line_count": 250,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LaplaceTransforms"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/Characters.lean": {
+      "line_count": 309,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.Basic",
+        "GaussianModel.Foundations.Hecke.LFunctions.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/CompactDual.lean": {
+      "line_count": 108,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/Defs.lean": {
+      "line_count": 46,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/Equidistribution.lean": {
+      "line_count": 151,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LaplaceTransforms",
+        "GaussianModel.Foundations.Hecke.WeylCriterion"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/Frobenius.lean": {
+      "line_count": 81,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/Landau.lean": {
+      "line_count": 123,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.Residues"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LaplaceTransforms.lean": {
+      "line_count": 155,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.Characters",
+        "GaussianModel.Foundations.Hecke.Measures",
+        "GaussianModel.Foundations.Hecke.Poles"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/Basic.lean": {
+      "line_count": 228,
+      "imports": [
+        "GaussianModel.Foundations.Statement.HeckeRiemannHypothesis"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/Continuation.lean": {
+      "line_count": 241,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.FunctionalEquation",
+        "GaussianModel.Foundations.Hecke.LFunctions.ExponentialGrowth"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/EulerProduct.lean": {
+      "line_count": 173,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.PrimePowers"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/ExponentialGrowth.lean": {
+      "line_count": 128,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/FunctionalEquation.lean": {
+      "line_count": 102,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Unfolding"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/GammaKernel.lean": {
+      "line_count": 122,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Theta",
+        "GaussianModel.Foundations.Hecke.LFunctions.Laplace"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/Growth.lean": {
+      "line_count": 243,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.HigherPrimePowers"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/HigherPrimePowers.lean": {
+      "line_count": 65,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Continuation"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/IdealLatticePoisson.lean": {
+      "line_count": 194,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Poisson"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/Laplace.lean": {
+      "line_count": 95,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.RapidDecay"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/Perron.lean": {
+      "line_count": 112,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.VerticalIntegrals"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/Poisson.lean": {
+      "line_count": 176,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.RapidDecay"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/PrimePowers.lean": {
+      "line_count": 106,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/PrimeSums.lean": {
+      "line_count": 110,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Growth",
+        "GaussianModel.Foundations.Hecke.LFunctions.Perron"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/Primitive.lean": {
+      "line_count": 183,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/RapidDecay.lean": {
+      "line_count": 103,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/Theta.lean": {
+      "line_count": 164,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.IdealLatticePoisson",
+        "GaussianModel.Foundations.Hecke.LFunctions.Primitive"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/Unfolding.lean": {
+      "line_count": 262,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.GammaKernel",
+        "GaussianModel.Foundations.Hecke.LFunctions.EulerProduct"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/LFunctions/VerticalIntegrals.lean": {
+      "line_count": 189,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.Laplace",
+        "GaussianModel.Foundations.Hecke.LFunctions.ExponentialGrowth"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/Main.lean": {
+      "line_count": 31,
+      "imports": [
+        "GaussianModel.Foundations.ArtinReciprocity.Main",
+        "GaussianModel.Foundations.Hecke.Equidistribution",
+        "GaussianModel.Foundations.Hecke.LFunctions.PrimeSums",
+        "GaussianModel.Foundations.Hecke.AverageLowerBound",
+        "GaussianModel.Foundations.Hecke.RealZeros",
+        "GaussianModel.Foundations.Ideles.Main"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/Measures.lean": {
+      "line_count": 71,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.Defs",
+        "GaussianModel.Foundations.Hecke.LFunctions.PrimePowers",
+        "GaussianModel.Foundations.Hecke.WienerIkehara"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/Poles.lean": {
+      "line_count": 94,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LFunctions.HigherPrimePowers",
+        "GaussianModel.Foundations.Hecke.Residues"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/RealZeros.lean": {
+      "line_count": 72,
+      "imports": [
+        "GaussianModel.Foundations.ArtinReciprocity.Defs",
+        "GaussianModel.Foundations.Hecke.Frobenius",
+        "GaussianModel.Foundations.Hecke.WeilInequality",
+        "GaussianModel.Foundations.Hecke.Zeta"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/Residues.lean": {
+      "line_count": 126,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/WeilInequality.lean": {
+      "line_count": 167,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.LaplaceTransforms"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/WeylCriterion.lean": {
+      "line_count": 84,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.CompactDual",
+        "GaussianModel.Foundations.Hecke.WienerIkehara"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/WienerIkehara.lean": {
+      "line_count": 127,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.Landau"
+      ]
+    },
+    "GaussianModel/Foundations/Hecke/Zeta.lean": {
+      "line_count": 87,
+      "imports": [
+        "GaussianModel.Foundations.Hecke.Characters",
+        "GaussianModel.Foundations.Hecke.Landau",
+        "GaussianModel.Foundations.Hecke.Poles"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/Adeles.lean": {
+      "line_count": 196,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.FiniteCompletions"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/ArchimedeanComponents.lean": {
+      "line_count": 91,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/Basic.lean": {
+      "line_count": 199,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/Boxes.lean": {
+      "line_count": 131,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.SiteEquidistribution",
+        "GaussianModel.Foundations.Ideles.TestFunctions",
+        "GaussianModel.Foundations.Ideles.Main"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/BoxRadius.lean": {
+      "line_count": 135,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.UniformDistributionOfSites"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/Defs.lean": {
+      "line_count": 190,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.ArchimedeanComponents",
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/FiniteCompletions.lean": {
+      "line_count": 159,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/Main.lean": {
+      "line_count": 162,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.Metric",
+        "GaussianModel.Foundations.Flow.LieNoSmallSubgroups"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/Metric.lean": {
+      "line_count": 176,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.Volume",
+        "GaussianModel.Foundations.Flow.Constructions"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/SiteEquidistribution.lean": {
+      "line_count": 115,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.Volume"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/TestFunctions.lean": {
+      "line_count": 205,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.Volume"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/UniformDistributionOfSites.lean": {
+      "line_count": 143,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.Boxes"
+      ]
+    },
+    "GaussianModel/Foundations/Ideles/Volume.lean": {
+      "line_count": 176,
+      "imports": [
+        "GaussianModel.Foundations.Ideles.Adeles"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/Basic.lean": {
+      "line_count": 158,
+      "imports": [
+        "GaussianModel.Foundations.Limit.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/Blocks.lean": {
+      "line_count": 121,
+      "imports": [
+        "GaussianModel.Foundations.Limit.Conditioning"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/Conditioning.lean": {
+      "line_count": 152,
+      "imports": [
+        "GaussianModel.Foundations.Limit.SubquotientEmbeddings",
+        "GaussianModel.Foundations.Limit.Slopes",
+        "GaussianModel.Foundations.Limit.Sorting"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/Defs.lean": {
+      "line_count": 113,
+      "imports": [
+        "GaussianModel.Foundations.Defs.FactorExchange",
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/DirectLimit.lean": {
+      "line_count": 117,
+      "imports": [
+        "GaussianModel.Foundations.Limit.Blocks",
+        "GaussianModel.Foundations.Ultralimits.Completeness"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/DirectLimitDegrees.lean": {
+      "line_count": 156,
+      "imports": [
+        "GaussianModel.Foundations.Limit.DirectLimit"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/DirectLimitSites.lean": {
+      "line_count": 205,
+      "imports": [
+        "GaussianModel.Foundations.Limit.DirectLimitDegrees",
+        "GaussianModel.Foundations.Limit.Extensions",
+        "GaussianModel.Foundations.Limit.LimitModel"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/DirectLimitSwaps.lean": {
+      "line_count": 85,
+      "imports": [
+        "GaussianModel.Foundations.Limit.DirectLimitSites",
+        "GaussianModel.Foundations.Limit.Swaps"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/Divisors.lean": {
+      "line_count": 52,
+      "imports": [
+        "GaussianModel.Foundations.Limit.Defs",
+        "GaussianModel.Foundations.Slopes.Degree"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/Extensions.lean": {
+      "line_count": 118,
+      "imports": [
+        "GaussianModel.Foundations.Limit.OptimalRepresentatives",
+        "GaussianModel.Foundations.Limit.TiltedDegreeBounds",
+        "GaussianModel.Foundations.Sites.Supports",
+        "GaussianModel.Foundations.Slopes.SubquotientSlopes"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/IncompleteModels.lean": {
+      "line_count": 25,
+      "imports": [
+        "GaussianModel.Foundations.Limit.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/LimitModel.lean": {
+      "line_count": 85,
+      "imports": [
+        "GaussianModel.Foundations.Limit.OptimalDegree",
+        "GaussianModel.Foundations.Limit.TameProducts",
+        "GaussianModel.Foundations.Limit.StrictConstants",
+        "GaussianModel.Foundations.Ultralimits.Sites"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/Main.lean": {
+      "line_count": 155,
+      "imports": [
+        "GaussianModel.Foundations.Limit.DirectLimitSwaps",
+        "GaussianModel.Foundations.Limit.TensorFactor"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/OptimalDegree.lean": {
+      "line_count": 217,
+      "imports": [
+        "GaussianModel.Foundations.Limit.Basic",
+        "GaussianModel.Foundations.Limit.Divisors",
+        "GaussianModel.Foundations.Ultralimits.Completeness",
+        "GaussianModel.Foundations.Classes.DirectSums"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/OptimalRepresentatives.lean": {
+      "line_count": 135,
+      "imports": [
+        "GaussianModel.Foundations.Limit.Basic",
+        "GaussianModel.Foundations.Limit.IncompleteModels",
+        "GaussianModel.Foundations.Ultralimits.Diagonal",
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/Slopes.lean": {
+      "line_count": 55,
+      "imports": [
+        "GaussianModel.Foundations.Limit.StrictConstants",
+        "GaussianModel.Foundations.Slopes.TensorSlopes02"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/Sorting.lean": {
+      "line_count": 72,
+      "imports": [
+        "GaussianModel.Foundations.Limit.TiltedDegreeBounds",
+        "GaussianModel.Foundations.Sites.Independence",
+        "GaussianModel.Foundations.Classes.Metric"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/StrictConstants.lean": {
+      "line_count": 161,
+      "imports": [
+        "GaussianModel.Foundations.Limit.OptimalRepresentatives",
+        "GaussianModel.Foundations.Sites.PermutationStableClasses",
+        "GaussianModel.Foundations.Slopes.Degree"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/SubquotientEmbeddings.lean": {
+      "line_count": 123,
+      "imports": [
+        "GaussianModel.Foundations.Classes.Metric",
+        "GaussianModel.Foundations.Ultralimits.SubquotientRank",
+        "GaussianModel.Foundations.Slopes.Degree"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/Swaps.lean": {
+      "line_count": 87,
+      "imports": [
+        "GaussianModel.Foundations.Defs.FactorExchange",
+        "GaussianModel.Foundations.Limit.StrictConstants"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/TameProducts.lean": {
+      "line_count": 100,
+      "imports": [
+        "GaussianModel.Foundations.Limit.OptimalRepresentatives",
+        "GaussianModel.Foundations.Classes.DirectSums"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/TensorFactor.lean": {
+      "line_count": 147,
+      "imports": [
+        "GaussianModel.Foundations.Limit.DirectLimitSites"
+      ]
+    },
+    "GaussianModel/Foundations/Limit/TiltedDegreeBounds.lean": {
+      "line_count": 83,
+      "imports": [
+        "GaussianModel.Foundations.Flag.CompleteLattice",
+        "GaussianModel.Foundations.Limit.Defs",
+        "GaussianModel.Foundations.Slopes.Degree"
+      ]
+    },
+    "GaussianModel/Foundations/LinearAlgebra/Basic.lean": {
+      "line_count": 220,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean": {
+      "line_count": 185,
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Rank"
+      ]
+    },
+    "GaussianModel/Foundations/LinearAlgebra/Lattice.lean": {
+      "line_count": 114,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/LinearAlgebra/Rank.lean": {
+      "line_count": 118,
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Basic",
+        "GaussianModel.Foundations.LinearAlgebra.Lattice"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/Basic.lean": {
+      "line_count": 299,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.Vanishing",
+        "GaussianModel.Foundations.MovingDivisors.Sheaf",
+        "GaussianModel.Foundations.Curve.PurePlaces",
+        "GaussianModel.Foundations.Places.Length"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/Construction.lean": {
+      "line_count": 135,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.Kernel"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/Defs.lean": {
+      "line_count": 196,
+      "imports": [
+        "GaussianModel.Foundations.Curve.GenericPointExistence"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/GenericPoint.lean": {
+      "line_count": 155,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.Basic",
+        "GaussianModel.Foundations.MovingDivisors.RegularDivisors.Convergence"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/Kernel.lean": {
+      "line_count": 167,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.Vanishing",
+        "GaussianModel.Foundations.MovingDivisors.Sheaf",
+        "GaussianModel.Foundations.MovingDivisors.RegularDivisors.RankOneReduction",
+        "GaussianModel.Foundations.MovingDivisors.RegularDivisors.Convergence"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/Main.lean": {
+      "line_count": 26,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.RegularDivisors.Main",
+        "GaussianModel.Foundations.MovingDivisors.Construction",
+        "GaussianModel.Foundations.MovingDivisors.GenericPoint",
+        "GaussianModel.Foundations.MovingDivisors.ThinLayers"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/Parts.lean": {
+      "line_count": 172,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.Basic",
+        "GaussianModel.Foundations.MovingDivisors.Kernel"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/RegularDivisors/Convergence.lean": {
+      "line_count": 109,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.Defs",
+        "GaussianModel.Foundations.Places.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/RegularDivisors/Length.lean": {
+      "line_count": 127,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.RegularDivisors.Sections"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/RegularDivisors/Main.lean": {
+      "line_count": 17,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.RegularDivisors.Quantile",
+        "GaussianModel.Foundations.MovingDivisors.RegularDivisors.Length"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/RegularDivisors/Operations.lean": {
+      "line_count": 64,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.RegularDivisors.Convergence"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/RegularDivisors/Quantile.lean": {
+      "line_count": 214,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.RegularDivisors.Operations",
+        "GaussianModel.Foundations.MovingDivisors.RegularDivisors.RankOneReduction",
+        "GaussianModel.Foundations.RiemannRoch.Regular"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/RegularDivisors/RankOneReduction.lean": {
+      "line_count": 70,
+      "imports": [
+        "GaussianModel.Foundations.Places.Basic",
+        "GaussianModel.Foundations.Sites.Packing"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/RegularDivisors/Sections.lean": {
+      "line_count": 110,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.RegularDivisors.Operations",
+        "GaussianModel.Foundations.RiemannRoch.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/Sheaf.lean": {
+      "line_count": 178,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.Defs",
+        "GaussianModel.Foundations.RiemannRoch.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/ThinLayers.lean": {
+      "line_count": 195,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.Parts"
+      ]
+    },
+    "GaussianModel/Foundations/MovingDivisors/Vanishing.lean": {
+      "line_count": 61,
+      "imports": [
+        "GaussianModel.Foundations.MovingDivisors.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/Bezout.lean": {
+      "line_count": 83,
+      "imports": [
+        "GaussianModel.Foundations.Orbits.IndependentConditions"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/ClosedOrbits.lean": {
+      "line_count": 150,
+      "imports": [
+        "GaussianModel.Foundations.Fibres.Defs",
+        "GaussianModel.Foundations.Fibres.Packings",
+        "GaussianModel.Foundations.RiemannRoch.Basic",
+        "GaussianModel.Foundations.Orbits.Separation"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/Congruence.lean": {
+      "line_count": 181,
+      "imports": [
+        "GaussianModel.Foundations.Curve.Translation",
+        "GaussianModel.Foundations.Places.Values",
+        "GaussianModel.Foundations.Sheaves.Reduction.Main",
+        "GaussianModel.Foundations.Sheaves.Reduction.Basic",
+        "GaussianModel.Foundations.Sheaves.Reduction.Primes"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/Converse.lean": {
+      "line_count": 164,
+      "imports": [
+        "GaussianModel.Foundations.Orbits.WeilInequality"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/ExactReturn.lean": {
+      "line_count": 112,
+      "imports": [
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/IndependentConditions.lean": {
+      "line_count": 157,
+      "imports": [
+        "GaussianModel.Foundations.Orbits.Staircase",
+        "GaussianModel.Foundations.Orbits.ClosedOrbits"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/Integrals.lean": {
+      "line_count": 128,
+      "imports": [
+        "GaussianModel.Foundations.Orbits.WeilInequality",
+        "GaussianModel.Foundations.Orbits.Packing"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/LinearAlgebra.lean": {
+      "line_count": 131,
+      "imports": [
+        "GaussianModel.Foundations.Sites.Independence",
+        "GaussianModel.Foundations.Classes.Metric",
+        "GaussianModel.Foundations.Fibres.Point"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/Main.lean": {
+      "line_count": 18,
+      "imports": [
+        "GaussianModel.Foundations.Orbits.Theorems",
+        "GaussianModel.Foundations.CodesAndCurves.CodesGiveCurves",
+        "GaussianModel.Foundations.CodesAndCurves.Translation"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/Packing.lean": {
+      "line_count": 97,
+      "imports": [
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/Primes.lean": {
+      "line_count": 33,
+      "imports": [
+        "GaussianModel.Foundations.Orbits.ClosedOrbits",
+        "GaussianModel.Foundations.Orbits.Congruence",
+        "GaussianModel.Foundations.Orbits.ExactReturn"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/Separation.lean": {
+      "line_count": 153,
+      "imports": [
+        "GaussianModel.Foundations.Flow.HaarVolume"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/Staircase.lean": {
+      "line_count": 115,
+      "imports": [
+        "GaussianModel.Foundations.Graphs.Basic",
+        "GaussianModel.Foundations.Fibres.Defs",
+        "GaussianModel.Foundations.Orbits.LinearAlgebra",
+        "GaussianModel.Foundations.Orbits.Integrals"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/Theorems.lean": {
+      "line_count": 44,
+      "imports": [
+        "GaussianModel.Foundations.Orbits.Bezout",
+        "GaussianModel.Foundations.Orbits.Primes",
+        "GaussianModel.Foundations.Orbits.Converse"
+      ]
+    },
+    "GaussianModel/Foundations/Orbits/WeilInequality.lean": {
+      "line_count": 211,
+      "imports": [
+        "GaussianModel.Foundations.Defs.Code"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Basic.lean": {
+      "line_count": 143,
+      "imports": [
+        "GaussianModel.Foundations.Places.Length",
+        "GaussianModel.Foundations.Places.WordSheaves"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Defs.lean": {
+      "line_count": 163,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Defs",
+        "GaussianModel.Foundations.Sites.SortedChain",
+        "GaussianModel.Foundations.Sites.Binomial"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Fibre/Defs.lean": {
+      "line_count": 20,
+      "imports": [
+        "GaussianModel.Foundations.Places.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Fibre/Main.lean": {
+      "line_count": 126,
+      "imports": [
+        "GaussianModel.Foundations.Places.Fibre.Defs",
+        "GaussianModel.Foundations.Places.Fibre.TorsionLinearAlgebra",
+        "GaussianModel.Foundations.Places.Fibre.Values",
+        "GaussianModel.Foundations.Ultralimits.Completeness"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Fibre/TorsionLinearAlgebra.lean": {
+      "line_count": 164,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.MonoidAction",
+        "GaussianModel.Foundations.Ultralimits.SubquotientRank"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Fibre/Values.lean": {
+      "line_count": 153,
+      "imports": [
+        "GaussianModel.Foundations.Places.Defs",
+        "GaussianModel.Foundations.Sheaves.Supports",
+        "GaussianModel.Foundations.Classes.Extension",
+        "GaussianModel.Foundations.Ultralimits.SiteAction"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Ideal/Basic.lean": {
+      "line_count": 176,
+      "imports": [
+        "GaussianModel.Foundations.Places.Kakutani.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Ideal/IdealsToPlaces.lean": {
+      "line_count": 256,
+      "imports": [
+        "GaussianModel.Foundations.Places.Ideal.SmithNormalForm",
+        "GaussianModel.Foundations.Places.Kakutani.Main"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Ideal/IndependentLatticeOrders.lean": {
+      "line_count": 187,
+      "imports": [
+        "GaussianModel.Foundations.Places.Ideal.LatticeOrder"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Ideal/LatticeOrder.lean": {
+      "line_count": 177,
+      "imports": [
+        "GaussianModel.Foundations.Places.Ideal.IdealsToPlaces",
+        "GaussianModel.Foundations.Places.Length"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Ideal/SmithNormalForm.lean": {
+      "line_count": 139,
+      "imports": [
+        "GaussianModel.Foundations.Places.Ideal.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Kakutani/Defs.lean": {
+      "line_count": 36,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Kakutani/Main.lean": {
+      "line_count": 252,
+      "imports": [
+        "GaussianModel.Foundations.Places.Kakutani.UltrafilterSpace"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Kakutani/UltrafilterSpace.lean": {
+      "line_count": 174,
+      "imports": [
+        "GaussianModel.Foundations.Places.Kakutani.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Lattice/Axioms.lean": {
+      "line_count": 185,
+      "imports": [
+        "GaussianModel.Foundations.Places.Lattice.CutFunction",
+        "GaussianModel.Foundations.Places.Lattice.Limit"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Lattice/CutFunction.lean": {
+      "line_count": 169,
+      "imports": [
+        "GaussianModel.Foundations.Places.Lattice.Pairs"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Lattice/Limit.lean": {
+      "line_count": 79,
+      "imports": [
+        "GaussianModel.Foundations.Places.Ideal.Basic",
+        "GaussianModel.Foundations.Ultralimits.Diagonal"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Lattice/Packing.lean": {
+      "line_count": 96,
+      "imports": [
+        "GaussianModel.Foundations.Places.Lattice.CutFunction",
+        "GaussianModel.Foundations.Sites.Packing"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Lattice/Pairs.lean": {
+      "line_count": 169,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.MonoidAction"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Length.lean": {
+      "line_count": 207,
+      "imports": [
+        "GaussianModel.Foundations.Places.Tail"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Main.lean": {
+      "line_count": 146,
+      "imports": [
+        "GaussianModel.Foundations.Places.Orders.Formula",
+        "GaussianModel.Foundations.Places.Fibre.Main",
+        "GaussianModel.Foundations.Places.Values"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Orders/Formula.lean": {
+      "line_count": 242,
+      "imports": [
+        "GaussianModel.Foundations.Places.Orders.GridRule",
+        "GaussianModel.Foundations.Places.Orders.WordsAndQuantiles"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Orders/GridRule.lean": {
+      "line_count": 163,
+      "imports": [
+        "GaussianModel.Foundations.Places.Orders.Norm"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Orders/Norm.lean": {
+      "line_count": 175,
+      "imports": [
+        "GaussianModel.Foundations.Places.Orders.Products"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Orders/Products.lean": {
+      "line_count": 212,
+      "imports": [
+        "GaussianModel.Foundations.Places.Orders.SmithSheafOrder",
+        "GaussianModel.Foundations.Places.QuotientProducts"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Orders/SmithSheafOrder.lean": {
+      "line_count": 166,
+      "imports": [
+        "GaussianModel.Foundations.Places.Ideal.IndependentLatticeOrders",
+        "GaussianModel.Foundations.Places.Lattice.Axioms",
+        "GaussianModel.Foundations.Places.Lattice.Packing"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Orders/WordsAndQuantiles.lean": {
+      "line_count": 278,
+      "imports": [
+        "GaussianModel.Foundations.Places.Orders.Products"
+      ]
+    },
+    "GaussianModel/Foundations/Places/QuotientProducts.lean": {
+      "line_count": 81,
+      "imports": [
+        "GaussianModel.Foundations.Places.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Tail.lean": {
+      "line_count": 194,
+      "imports": [
+        "GaussianModel.Foundations.Places.Defs",
+        "GaussianModel.Foundations.Sheaves.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Places/Values.lean": {
+      "line_count": 244,
+      "imports": [
+        "GaussianModel.Foundations.Places.Basic",
+        "GaussianModel.Foundations.Sheaves.Reduction.Length",
+        "GaussianModel.Foundations.Sheaves.Reduction.TorsionSheaves"
+      ]
+    },
+    "GaussianModel/Foundations/Places/WordSheaves.lean": {
+      "line_count": 145,
+      "imports": [
+        "GaussianModel.Foundations.Places.Defs",
+        "GaussianModel.Foundations.Sheaves.MonoidAction"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/ApproximateSpans.lean": {
+      "line_count": 238,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Arithmetic.lean": {
+      "line_count": 186,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Circuit.Logic"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Frame.lean": {
+      "line_count": 121,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Machines"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Grid.lean": {
+      "line_count": 94,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Machines",
+        "GaussianModel.Foundations.PlanarCrossing.PlaneNetworks"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Logic.lean": {
+      "line_count": 212,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Circuit.PropertyCircuits"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Main.lean": {
+      "line_count": 140,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Circuit.Part01",
+        "GaussianModel.Foundations.PlanarCrossing.Circuit.Grid",
+        "GaussianModel.Foundations.PlanarCrossing.Circuit.PlaneNetworks",
+        "GaussianModel.Foundations.PlanarCrossing.Circuit.Frame"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean": {
+      "line_count": 220,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Circuit.Arithmetic"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/PlaneNetworks.lean": {
+      "line_count": 150,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.CompressionStatements",
+        "GaussianModel.Foundations.PlanarCrossing.Compression.FrameSums"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/PropertyCircuits.lean": {
+      "line_count": 278,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Machines"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Diagonal.lean": {
+      "line_count": 92,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Compression.Main",
+        "GaussianModel.Foundations.PlanarCrossing.Machines"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Digits.lean": {
+      "line_count": 172,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Compression.FrameSums"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Compression/FrameSums.lean": {
+      "line_count": 123,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Compression/InductionStep.lean": {
+      "line_count": 286,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Compression.Digits",
+        "GaussianModel.Foundations.PlanarCrossing.PlaneNetworks"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Main.lean": {
+      "line_count": 72,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Compression.InductionStep"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/CompressionStatements.lean": {
+      "line_count": 112,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.PlaneGraphs"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Cut/Count.lean": {
+      "line_count": 266,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Cut.Shapes"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Cut/Main.lean": {
+      "line_count": 123,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Cut.Count"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Cut/Relabelling.lean": {
+      "line_count": 182,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Cut/Shapes.lean": {
+      "line_count": 119,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Cut.UncountedShapes",
+        "GaussianModel.Foundations.PlanarCrossing.Cut.Tilings"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Cut/Tilings.lean": {
+      "line_count": 112,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Cut.Relabelling"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Cut/UncountedShapes.lean": {
+      "line_count": 113,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Cut.Relabelling"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Defs.lean": {
+      "line_count": 42,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Division/Defs.lean": {
+      "line_count": 82,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.PlaneGraphs"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Division/EdgeIncidenceWire.lean": {
+      "line_count": 81,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Division.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Division/Euler.lean": {
+      "line_count": 227,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Division.Stage",
+        "GaussianModel.Foundations.PlanarCrossing.Division.EdgeIncidenceWire"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Division/Main.lean": {
+      "line_count": 214,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Division.Pieces",
+        "GaussianModel.Foundations.PlanarCrossing.Division.Euler",
+        "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Division/Pieces.lean": {
+      "line_count": 187,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Division.Ranks",
+        "GaussianModel.Foundations.PlanarCrossing.Division.EdgeIncidenceWire"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Division/Ranks.lean": {
+      "line_count": 184,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Division.Stage"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Division/Stage.lean": {
+      "line_count": 215,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Division.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/Arrays.lean": {
+      "line_count": 156,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Drawing.Sums"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/Basic.lean": {
+      "line_count": 171,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/Contraction.lean": {
+      "line_count": 205,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Drawing.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/DrawnNetworksGadget.lean": {
+      "line_count": 107,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Drawing.Arrays",
+        "GaussianModel.Foundations.PlanarCrossing.Drawing.VertexSplitting"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/Main.lean": {
+      "line_count": 163,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Drawing.TagSubstitution",
+        "GaussianModel.Foundations.PlanarCrossing.Drawing.Contraction"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/Sums.lean": {
+      "line_count": 167,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Drawing.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/TagSubstitution.lean": {
+      "line_count": 147,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Drawing.DrawnNetworksGadget"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/VertexSplitting.lean": {
+      "line_count": 107,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Drawing.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Machines.lean": {
+      "line_count": 170,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.PlaneGraphs"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Main.lean": {
+      "line_count": 23,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.ApproximateSpans",
+        "GaussianModel.Foundations.PlanarCrossing.Compression.Diagonal",
+        "GaussianModel.Foundations.PlanarCrossing.Trees.Main",
+        "GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.Main",
+        "GaussianModel.Foundations.PlanarCrossing.Division.Main",
+        "GaussianModel.Foundations.PlanarCrossing.Cut.Main",
+        "GaussianModel.Foundations.PlanarCrossing.Drawing.Main",
+        "GaussianModel.Foundations.PlanarCrossing.Circuit.Main",
+        "GaussianModel.Foundations.PlanarCrossing.SortingNetworks.Main",
+        "GaussianModel.Foundations.PlanarCrossing.Packing.Main",
+        "GaussianModel.Foundations.PlanarCrossing.Surface.Main",
+        "GaussianModel.Foundations.PlanarCrossing.UniversalSystem.Main",
+        "GaussianModel.Foundations.PlanarCrossing.RibbonCutting.Main"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Bounds.lean": {
+      "line_count": 102,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Packing.State"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Line.lean": {
+      "line_count": 190,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Machines"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Main.lean": {
+      "line_count": 122,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Packing.Value",
+        "GaussianModel.Foundations.PlanarCrossing.Circuit.Part01"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Packing/RoutingMachine.lean": {
+      "line_count": 128,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Packing.Bounds",
+        "GaussianModel.Foundations.PlanarCrossing.Packing.Words"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Packing/State.lean": {
+      "line_count": 185,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Packing.Line"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Value.lean": {
+      "line_count": 116,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Packing.RoutingMachine"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Words.lean": {
+      "line_count": 144,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Packing.Line"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Basic.lean": {
+      "line_count": 150,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.PlaneGraphs"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Main.lean": {
+      "line_count": 94,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.Soundness",
+        "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Nested.lean": {
+      "line_count": 291,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.SpanningTreeTour"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SimpleGraphs.lean": {
+      "line_count": 227,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.Nested"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Soundness.lean": {
+      "line_count": 216,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.SimpleGraphs"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SpanningTreeTour.lean": {
+      "line_count": 191,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean": {
+      "line_count": 155,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/PlaneNetworks.lean": {
+      "line_count": 245,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Codes.lean": {
+      "line_count": 113,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Division.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Glue.lean": {
+      "line_count": 265,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Division.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Main.lean": {
+      "line_count": 181,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.RibbonCutting.PolynomialCircuit"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/PolynomialCircuit.lean": {
+      "line_count": 186,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.RibbonCutting.System",
+        "GaussianModel.Foundations.PlanarCrossing.Circuit.Part01"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/System.lean": {
+      "line_count": 202,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.RibbonCutting.Words",
+        "GaussianModel.Foundations.PlanarCrossing.RibbonCutting.Codes"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Words.lean": {
+      "line_count": 237,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.RibbonCutting.Glue",
+        "GaussianModel.Foundations.PlanarCrossing.Machines"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/SortingNetworks/BatcherBitonic.lean": {
+      "line_count": 228,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/SortingNetworks/Main.lean": {
+      "line_count": 100,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.SortingNetworks.RoutingMachine",
+        "GaussianModel.Foundations.PlanarCrossing.Circuit.Part01"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/SortingNetworks/RoutingMachine.lean": {
+      "line_count": 221,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Machines",
+        "GaussianModel.Foundations.PlanarCrossing.SortingNetworks.BatcherBitonic"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Surface/FillingIncidence.lean": {
+      "line_count": 226,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Machines"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Surface/Fillings.lean": {
+      "line_count": 167,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Surface.FillingIncidence"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Surface/Main.lean": {
+      "line_count": 162,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Surface.Fillings"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Trees/CrossingHypothesis.lean": {
+      "line_count": 143,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Trees.NetworksOnWirings",
+        "GaussianModel.Foundations.PlanarCrossing.ApproximateSpans"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Trees/Main.lean": {
+      "line_count": 173,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Trees.PlanarNetworks",
+        "GaussianModel.Foundations.PlanarCrossing.PlaneNetworks"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Trees/Moves.lean": {
+      "line_count": 170,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Trees.CrossingHypothesis"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Trees/NetworksOnWirings.lean": {
+      "line_count": 146,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Trees/PatchesWiringsGrids.lean": {
+      "line_count": 156,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Trees.Moves",
+        "GaussianModel.Foundations.PlanarCrossing.Trees.PlaneTreesDigits"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Trees/PlanarNetworks.lean": {
+      "line_count": 174,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Trees.PatchesWiringsGrids"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/Trees/PlaneTreesDigits.lean": {
+      "line_count": 117,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Description.lean": {
+      "line_count": 210,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.UniversalSystem.Runs",
+        "GaussianModel.Foundations.PlanarCrossing.Surface.Main"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/LookupChain.lean": {
+      "line_count": 97,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.Surface.FillingIncidence"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Main.lean": {
+      "line_count": 99,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.UniversalSystem.Description",
+        "GaussianModel.Foundations.PlanarCrossing.Circuit.Part01"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Runs.lean": {
+      "line_count": 121,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.UniversalSystem.System"
+      ]
+    },
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/System.lean": {
+      "line_count": 120,
+      "imports": [
+        "GaussianModel.Foundations.PlanarCrossing.UniversalSystem.LookupChain"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Basic.lean": {
+      "line_count": 281,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Regular"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/ConstantLimit.lean": {
+      "line_count": 178,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.LagrangeInterpolation",
+        "GaussianModel.Foundations.RiemannRoch.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Defs.lean": {
+      "line_count": 65,
+      "imports": [
+        "GaussianModel.Foundations.Classes.GeneratedClasses",
+        "GaussianModel.Foundations.Sites.PermutationStableClasses",
+        "GaussianModel.Foundations.Slopes.SubquotientSlopes",
+        "GaussianModel.Foundations.Sheaves.Supports",
+        "GaussianModel.Foundations.Sheaves.Slopes.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/LagrangeInterpolation.lean": {
+      "line_count": 174,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Resolutions"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Lemmas.lean": {
+      "line_count": 120,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Regular",
+        "GaussianModel.Foundations.Ultralimits.Diagonal"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Main.lean": {
+      "line_count": 108,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.SheafSections",
+        "GaussianModel.Foundations.RiemannRoch.Stage.Main",
+        "GaussianModel.Foundations.Limit.Main"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Regular.lean": {
+      "line_count": 123,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Defs",
+        "GaussianModel.Foundations.Classes.Metric",
+        "GaussianModel.Foundations.Sheaves.MonoidAction"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Representatives.lean": {
+      "line_count": 151,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Values"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Resolutions.lean": {
+      "line_count": 182,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Representatives"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/ResolvedRiemannRoch.lean": {
+      "line_count": 125,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.ZeroEstimate"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Sections.lean": {
+      "line_count": 120,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.ConstantLimit"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/SheafSections.lean": {
+      "line_count": 192,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.ResolvedRiemannRoch",
+        "GaussianModel.Foundations.Sheaves.Slopes.Bundles"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Stage/Block.lean": {
+      "line_count": 152,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Stage.LargeNumbers",
+        "GaussianModel.Foundations.RiemannRoch.Stage.RobustPositions"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Stage/Defs.lean": {
+      "line_count": 56,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.SubquotientSlopes",
+        "GaussianModel.Foundations.Sites.Independence"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Stage/Hull.lean": {
+      "line_count": 108,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Stage.Defs",
+        "GaussianModel.Foundations.Sites.Words",
+        "GaussianModel.Foundations.Sites.Packing",
+        "GaussianModel.Foundations.Slopes.TensorSlopes02"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Stage/LargeNumbers.lean": {
+      "line_count": 89,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.FiniteProducts"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Stage/Main.lean": {
+      "line_count": 119,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Stage.MultiplicityStabilisation"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Stage/MultiplicityStabilisation.lean": {
+      "line_count": 199,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Stage.Block",
+        "GaussianModel.Foundations.RiemannRoch.Stage.Hull"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Stage/RobustPositions.lean": {
+      "line_count": 122,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Statement"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Statement.lean": {
+      "line_count": 57,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Defs",
+        "GaussianModel.Foundations.Limit.Swaps",
+        "GaussianModel.Foundations.Flow.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Tower.lean": {
+      "line_count": 185,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Lemmas",
+        "GaussianModel.Foundations.RiemannRoch.Stage.Defs",
+        "GaussianModel.Foundations.RiemannRoch.Statement"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/Values.lean": {
+      "line_count": 146,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Tower",
+        "GaussianModel.Foundations.RiemannRoch.Stage.Hull"
+      ]
+    },
+    "GaussianModel/Foundations/RiemannRoch/ZeroEstimate.lean": {
+      "line_count": 173,
+      "imports": [
+        "GaussianModel.Foundations.RiemannRoch.Sections",
+        "GaussianModel.Foundations.Limit.Slopes"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Basic.lean": {
+      "line_count": 266,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Defs",
+        "GaussianModel.Foundations.Classes.DirectSums",
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Construction/Embeddings.lean": {
+      "line_count": 47,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Construction.FormalImages"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Construction/EulerDegree.lean": {
+      "line_count": 93,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Presentations",
+        "GaussianModel.Foundations.Ultralimits.Henkin"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Construction/Existence.lean": {
+      "line_count": 86,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Construction.FormalImages"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Construction/FormalImages.lean": {
+      "line_count": 134,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Construction.EulerDegree"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Construction/Tensor.lean": {
+      "line_count": 220,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Supports"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Defs.lean": {
+      "line_count": 102,
+      "imports": [
+        "GaussianModel.Foundations.Defs.TensorSubobjectAxioms",
+        "GaussianModel.Foundations.Classes.IntegerMatrices"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/ExactTensor.lean": {
+      "line_count": 175,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Supports"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Main.lean": {
+      "line_count": 13,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Construction.Existence",
+        "GaussianModel.Foundations.Sheaves.Construction.Embeddings",
+        "GaussianModel.Foundations.Sheaves.Construction.Tensor"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/MonoidAction.lean": {
+      "line_count": 199,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.ExactTensor"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Presentations.lean": {
+      "line_count": 89,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Reduction/Basic.lean": {
+      "line_count": 169,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Reduction.Defs",
+        "GaussianModel.Foundations.Sheaves.Reduction.Length",
+        "GaussianModel.Foundations.Sheaves.Reduction.Specialisation",
+        "GaussianModel.Foundations.Sites.Independence"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Reduction/Defs.lean": {
+      "line_count": 74,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.Height",
+        "GaussianModel.Foundations.Classes.GeneratedClasses",
+        "GaussianModel.Foundations.Classes.Metric"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Reduction/Length.lean": {
+      "line_count": 190,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.Degree",
+        "GaussianModel.Foundations.Classes.Metric"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Reduction/Main.lean": {
+      "line_count": 157,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Reduction.Defs",
+        "GaussianModel.Foundations.Sheaves.Reduction.TorsionSheaves",
+        "GaussianModel.Foundations.Sheaves.Reduction.Specialisation",
+        "GaussianModel.Foundations.Ultralimits.SubquotientRank",
+        "GaussianModel.Foundations.Ultralimits.Completeness",
+        "GaussianModel.Foundations.Sites.Supports"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Reduction/Primes.lean": {
+      "line_count": 26,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Reduction.Defs",
+        "GaussianModel.Foundations.Sheaves.Reduction.Length",
+        "GaussianModel.Foundations.Defs.Code"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Reduction/Specialisation.lean": {
+      "line_count": 176,
+      "imports": [
+        "GaussianModel.Foundations.Classes.LinearRelations"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Reduction/TorsionSheaves.lean": {
+      "line_count": 31,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Basic",
+        "GaussianModel.Foundations.Sheaves.Reduction.Length"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Slopes/Basic.lean": {
+      "line_count": 255,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Basic",
+        "GaussianModel.Foundations.Slopes.RankDegreeLattice"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Slopes/Bundles.lean": {
+      "line_count": 121,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Slopes.Steps",
+        "GaussianModel.Foundations.Sheaves.Supports",
+        "GaussianModel.Foundations.Slopes.SubquotientSlopes"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Slopes/Defs.lean": {
+      "line_count": 10,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Slopes.Product"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Slopes/Product.lean": {
+      "line_count": 209,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Slopes.Bundles",
+        "GaussianModel.Foundations.Sheaves.MonoidAction",
+        "GaussianModel.Foundations.Slopes.TensorSlopes02",
+        "GaussianModel.Foundations.Classes.DirectSums"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Slopes/Steps.lean": {
+      "line_count": 202,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Slopes.Basic",
+        "GaussianModel.Foundations.Sheaves.Presentations",
+        "GaussianModel.Foundations.Slopes.HarderNarasimhanSteps",
+        "GaussianModel.Foundations.Slopes.Degree"
+      ]
+    },
+    "GaussianModel/Foundations/Sheaves/Supports.lean": {
+      "line_count": 193,
+      "imports": [
+        "GaussianModel.Foundations.Sheaves.Presentations",
+        "GaussianModel.Foundations.Sites.Independence"
+      ]
+    },
+    "GaussianModel/Foundations/Sites/Binomial.lean": {
+      "line_count": 169,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Sites/Independence.lean": {
+      "line_count": 214,
+      "imports": [
+        "GaussianModel.Foundations.Sites.Supports",
+        "GaussianModel.Foundations.Classes.Metric",
+        "GaussianModel.Foundations.Sites.Product"
+      ]
+    },
+    "GaussianModel/Foundations/Sites/Packing.lean": {
+      "line_count": 226,
+      "imports": [
+        "GaussianModel.Foundations.Sites.Independence"
+      ]
+    },
+    "GaussianModel/Foundations/Sites/PermutationStableClasses.lean": {
+      "line_count": 154,
+      "imports": [
+        "GaussianModel.Foundations.Sites.Packing",
+        "GaussianModel.Foundations.Sites.Words"
+      ]
+    },
+    "GaussianModel/Foundations/Sites/Product.lean": {
+      "line_count": 82,
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Lattice"
+      ]
+    },
+    "GaussianModel/Foundations/Sites/SortedChain.lean": {
+      "line_count": 166,
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Lattice"
+      ]
+    },
+    "GaussianModel/Foundations/Sites/Supports.lean": {
+      "line_count": 222,
+      "imports": [
+        "GaussianModel.Foundations.Defs.TensorSubobjectAxioms"
+      ]
+    },
+    "GaussianModel/Foundations/Sites/Words.lean": {
+      "line_count": 161,
+      "imports": [
+        "GaussianModel.Foundations.Sites.Independence",
+        "GaussianModel.Foundations.Sites.SortedChain",
+        "GaussianModel.Foundations.Sites.Binomial"
+      ]
+    },
+    "GaussianModel/Foundations/Slopes/ConvexAnalysis.lean": {
+      "line_count": 141,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Slopes/Degree.lean": {
+      "line_count": 209,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel/Foundations/Slopes/FiniteProducts.lean": {
+      "line_count": 140,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.TensorSlopes02",
+        "GaussianModel.Foundations.Sites.Words"
+      ]
+    },
+    "GaussianModel/Foundations/Slopes/HarderNarasimhanSteps.lean": {
+      "line_count": 274,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.RankDegreeLattice",
+        "GaussianModel.Foundations.LinearAlgebra.Lattice"
+      ]
+    },
+    "GaussianModel/Foundations/Slopes/Height.lean": {
+      "line_count": 197,
+      "imports": [
+        "GaussianModel.Foundations.Defs.TensorSubobjectAxioms"
+      ]
+    },
+    "GaussianModel/Foundations/Slopes/Morphism.lean": {
+      "line_count": 188,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.Degree",
+        "GaussianModel.Foundations.Classes.GraphMaps"
+      ]
+    },
+    "GaussianModel/Foundations/Slopes/RankDegreeLattice.lean": {
+      "line_count": 214,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.ConvexAnalysis"
+      ]
+    },
+    "GaussianModel/Foundations/Slopes/StepsUnderIsomorphisms.lean": {
+      "line_count": 126,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.HarderNarasimhanSteps"
+      ]
+    },
+    "GaussianModel/Foundations/Slopes/SubquotientSlopes.lean": {
+      "line_count": 238,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.TwistedSlopes"
+      ]
+    },
+    "GaussianModel/Foundations/Slopes/TensorSlopes.lean": {
+      "line_count": 206,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.StepsUnderIsomorphisms"
+      ]
+    },
+    "GaussianModel/Foundations/Slopes/TensorSlopes02.lean": {
+      "line_count": 176,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.SubquotientSlopes",
+        "GaussianModel.Foundations.Slopes.TensorSlopes",
+        "GaussianModel.Foundations.Sites.Independence"
+      ]
+    },
+    "GaussianModel/Foundations/Slopes/TwistedSlopes.lean": {
+      "line_count": 201,
+      "imports": [
+        "GaussianModel.Foundations.Slopes.Degree",
+        "GaussianModel.Foundations.Slopes.StepsUnderIsomorphisms",
+        "GaussianModel.Foundations.Classes.DirectSums"
+      ]
+    },
+    "GaussianModel/Foundations/Statement/Category.lean": {
+      "line_count": 61,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Statement/Curves.lean": {
+      "line_count": 68,
+      "imports": [
+        "GaussianModel.Foundations.Defs.GeneralCode",
+        "GaussianModel.Foundations.MovingDivisors.Defs",
+        "GaussianModel.Foundations.RiemannRoch.Statement",
+        "GaussianModel.Foundations.Classes.PartialEmbeddings",
+        "GaussianModel.Foundations.Graphs.Boxes.Profile"
+      ]
+    },
+    "GaussianModel/Foundations/Statement/HeckeRiemannHypothesis.lean": {
+      "line_count": 51,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/BlockMatrices.lean": {
+      "line_count": 61,
+      "imports": [
+        "GaussianModel.Foundations.ChargedBits.LargeMatrices"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Boxes.lean": {
+      "line_count": 213,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Continuity"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Bubble/BlockMatrixSize.lean": {
+      "line_count": 122,
+      "imports": [
+        "GaussianModel.Foundations.Theta.MatrixAction",
+        "GaussianModel.Foundations.Theta.Defs",
+        "GaussianModel.Foundations.Slopes.Morphism",
+        "GaussianModel.Foundations.Sheaves.Reduction.Basic",
+        "GaussianModel.Foundations.Sheaves.Reduction.Primes"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Bubble/CauchyMatrix.lean": {
+      "line_count": 89,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Bubble.BlockMatrixSize"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Bubble/Comparison.lean": {
+      "line_count": 159,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Bubble.Defect",
+        "GaussianModel.Foundations.Theta.Bubble.Multipole"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Bubble/Defect.lean": {
+      "line_count": 95,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Bubble.Layer"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Bubble/DirectSums.lean": {
+      "line_count": 54,
+      "imports": [
+        "GaussianModel.Foundations.Classes.DirectSums",
+        "GaussianModel.Foundations.Classes.Metric"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Bubble/Layer.lean": {
+      "line_count": 129,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Bubble.CauchyMatrix"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Bubble/Main.lean": {
+      "line_count": 114,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Bubble.Comparison"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Bubble/Multipole.lean": {
+      "line_count": 138,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Bubble.CauchyMatrix",
+        "GaussianModel.Foundations.Theta.Bubble.DirectSums"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Continuity.lean": {
+      "line_count": 181,
+      "imports": [
+        "GaussianModel.Foundations.Theta.TestFunctions",
+        "GaussianModel.Foundations.Theta.Stack"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/CountLimit.lean": {
+      "line_count": 71,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Boxes",
+        "GaussianModel.Foundations.Hecke.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Defs.lean": {
+      "line_count": 117,
+      "imports": [
+        "GaussianModel.Foundations.Theta.BlockMatrices",
+        "GaussianModel.Foundations.Slopes.Height",
+        "GaussianModel.Foundations.Ideles.BoxRadius"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/FaithfulCodes.lean": {
+      "line_count": 130,
+      "imports": [
+        "GaussianModel.Foundations.Theta.ThetaCode",
+        "GaussianModel.Foundations.Sheaves.Reduction.Primes"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/HeightOfValue.lean": {
+      "line_count": 149,
+      "imports": [
+        "GaussianModel.Foundations.Theta.CountLimit"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Main.lean": {
+      "line_count": 52,
+      "imports": [
+        "GaussianModel.Foundations.Theta.WeilInequality",
+        "GaussianModel.Foundations.Theta.Rational",
+        "GaussianModel.Foundations.Theta.MarkedLine.Main",
+        "GaussianModel.Foundations.Theta.Bubble.Main",
+        "GaussianModel.Foundations.Theta.Marks.Main",
+        "GaussianModel.Foundations.Sheaves.Main",
+        "GaussianModel.Foundations.Sheaves.Reduction.Main",
+        "GaussianModel.Foundations.Hecke.Equidistribution"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/MarkedLine/Admissible.lean": {
+      "line_count": 248,
+      "imports": [
+        "GaussianModel.Foundations.Theta.MatrixAction"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/MarkedLine/CauchyMatrix.lean": {
+      "line_count": 88,
+      "imports": [
+        "GaussianModel.Foundations.Theta.MarkedLine.DifferentialOperators"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/MarkedLine/DifferentialOperators.lean": {
+      "line_count": 132,
+      "imports": [
+        "GaussianModel.Foundations.Theta.MarkedLine.HermiteInterpolation"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/MarkedLine/HermiteInterpolation.lean": {
+      "line_count": 170,
+      "imports": [
+        "GaussianModel.Foundations.Theta.MarkedLine.PolynomialModule"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/MarkedLine/Main.lean": {
+      "line_count": 98,
+      "imports": [
+        "GaussianModel.Foundations.Theta.MarkedLine.CauchyMatrix",
+        "GaussianModel.Foundations.Theta.MarkedLine.Value"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/MarkedLine/PolynomialModule.lean": {
+      "line_count": 174,
+      "imports": [
+        "GaussianModel.Foundations.Theta.MarkedLine.Admissible",
+        "GaussianModel.Foundations.Theta.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/MarkedLine/Value.lean": {
+      "line_count": 200,
+      "imports": [
+        "GaussianModel.Foundations.Theta.MarkedLine.DifferentialOperators"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Marks/AdditiveCharactersLattices.lean": {
+      "line_count": 96,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Marks.Weyl",
+        "GaussianModel.Foundations.Ideles.Boxes"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Marks/Bits.lean": {
+      "line_count": 130,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Marks.Gates",
+        "GaussianModel.Foundations.Theta.Marks.UniformFunctions",
+        "GaussianModel.Foundations.Slopes.Height"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Marks/FlagLevel.lean": {
+      "line_count": 76,
+      "imports": [
+        "GaussianModel.Foundations.Flag.Opposite",
+        "GaussianModel.Foundations.LinearAlgebra.Rank"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Marks/Gates.lean": {
+      "line_count": 130,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Marks.FlagLevel",
+        "GaussianModel.Foundations.ChargedBits.Defs",
+        "GaussianModel.Foundations.Sites.Independence"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Marks/Main.lean": {
+      "line_count": 107,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Marks.ValueCharge",
+        "GaussianModel.Foundations.Theta.Marks.AdditiveCharactersLattices"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Marks/ShortValue.lean": {
+      "line_count": 113,
+      "imports": [
+        "GaussianModel.Foundations.Theta.TestFunctions",
+        "GaussianModel.Foundations.Hecke.Defs"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Marks/UniformFunctions.lean": {
+      "line_count": 70,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Marks/ValueCharge.lean": {
+      "line_count": 81,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Marks.Bits",
+        "GaussianModel.Foundations.Theta.Marks.ShortValue"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Marks/Weyl.lean": {
+      "line_count": 149,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Marks.UniformFunctions"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/MatrixAction.lean": {
+      "line_count": 47,
+      "imports": [
+        "GaussianModel.Foundations.Theta.BlockMatrices"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Rational.lean": {
+      "line_count": 45,
+      "imports": [
+        "GaussianModel.Foundations.Theta.FaithfulCodes"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/Stack.lean": {
+      "line_count": 112,
+      "imports": [
+        "GaussianModel.Foundations.Sites.Packing",
+        "GaussianModel.Foundations.Sheaves.Reduction.Basic",
+        "GaussianModel.Foundations.Slopes.TensorSlopes02"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/TestFunctions.lean": {
+      "line_count": 33,
+      "imports": [
+        "GaussianModel.Foundations.Theta.Defs",
+        "GaussianModel.Foundations.Ideles.UniformDistributionOfSites"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/ThetaCode.lean": {
+      "line_count": 186,
+      "imports": [
+        "GaussianModel.Foundations.Theta.HeightOfValue",
+        "GaussianModel.Foundations.Limit.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Theta/WeilInequality.lean": {
+      "line_count": 53,
+      "imports": [
+        "GaussianModel.Foundations.Theta.FaithfulCodes"
+      ]
+    },
+    "GaussianModel/Foundations/Ultralimits/Basic.lean": {
+      "line_count": 135,
+      "imports": [
+        "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+      ]
+    },
+    "GaussianModel/Foundations/Ultralimits/Completeness.lean": {
+      "line_count": 136,
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Defs",
+        "GaussianModel.Foundations.Ultralimits.Diagonal",
+        "GaussianModel.Foundations.Ultralimits.Quotient"
+      ]
+    },
+    "GaussianModel/Foundations/Ultralimits/Defs.lean": {
+      "line_count": 111,
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Product"
+      ]
+    },
+    "GaussianModel/Foundations/Ultralimits/Diagonal.lean": {
+      "line_count": 60,
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    "GaussianModel/Foundations/Ultralimits/Henkin.lean": {
+      "line_count": 243,
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Ultralimits/Product.lean": {
+      "line_count": 130,
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Ultralimits/Quotient.lean": {
+      "line_count": 93,
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Henkin"
+      ]
+    },
+    "GaussianModel/Foundations/Ultralimits/SiteAction.lean": {
+      "line_count": 105,
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Basic",
+        "GaussianModel.Foundations.Sites.Supports"
+      ]
+    },
+    "GaussianModel/Foundations/Ultralimits/Sites.lean": {
+      "line_count": 121,
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Completeness",
+        "GaussianModel.Foundations.Ultralimits.SiteAction"
+      ]
+    },
+    "GaussianModel/Foundations/Ultralimits/Subquotient.lean": {
+      "line_count": 185,
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Basic"
+      ]
+    },
+    "GaussianModel/Foundations/Ultralimits/SubquotientRank.lean": {
+      "line_count": 109,
+      "imports": [
+        "GaussianModel.Foundations.Ultralimits.Subquotient"
+      ]
+    }
+  }
+}
