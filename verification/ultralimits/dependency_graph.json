@@ -1,0 +1,214 @@
+{
+  "baseline": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+  "kind": "local source import closure, not declaration-level axioms",
+  "targets": {
+    "GaussianModel/Foundations/Ultralimits/Sites.lean": {
+      "local_modules": 15,
+      "lines": 2086,
+      "external_imports": [
+        "Mathlib.lean"
+      ],
+      "closure": [
+        "GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean",
+        "GaussianModel/Foundations/LinearAlgebra/Basic.lean",
+        "GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean",
+        "GaussianModel/Foundations/LinearAlgebra/Lattice.lean",
+        "GaussianModel/Foundations/LinearAlgebra/Rank.lean",
+        "GaussianModel/Foundations/Sites/Supports.lean",
+        "GaussianModel/Foundations/Ultralimits/Basic.lean",
+        "GaussianModel/Foundations/Ultralimits/Completeness.lean",
+        "GaussianModel/Foundations/Ultralimits/Defs.lean",
+        "GaussianModel/Foundations/Ultralimits/Diagonal.lean",
+        "GaussianModel/Foundations/Ultralimits/Henkin.lean",
+        "GaussianModel/Foundations/Ultralimits/Product.lean",
+        "GaussianModel/Foundations/Ultralimits/Quotient.lean",
+        "GaussianModel/Foundations/Ultralimits/SiteAction.lean",
+        "GaussianModel/Foundations/Ultralimits/Sites.lean"
+      ]
+    },
+    "GaussianModel/Foundations/ChargedBits/OptimalDegree.lean": {
+      "local_modules": 18,
+      "lines": 2543,
+      "external_imports": [
+        "Mathlib.lean"
+      ],
+      "closure": [
+        "GaussianModel/Foundations/ChargedBits/NearlyNonpositiveDegrees.lean",
+        "GaussianModel/Foundations/ChargedBits/OptimalDegree.lean",
+        "GaussianModel/Foundations/Classes/DirectSums.lean",
+        "GaussianModel/Foundations/Classes/IntegerMatrices.lean",
+        "GaussianModel/Foundations/Classes/Metric.lean",
+        "GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean",
+        "GaussianModel/Foundations/LinearAlgebra/Basic.lean",
+        "GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean",
+        "GaussianModel/Foundations/LinearAlgebra/Lattice.lean",
+        "GaussianModel/Foundations/LinearAlgebra/Rank.lean",
+        "GaussianModel/Foundations/Slopes/Height.lean",
+        "GaussianModel/Foundations/Ultralimits/Basic.lean",
+        "GaussianModel/Foundations/Ultralimits/Completeness.lean",
+        "GaussianModel/Foundations/Ultralimits/Defs.lean",
+        "GaussianModel/Foundations/Ultralimits/Diagonal.lean",
+        "GaussianModel/Foundations/Ultralimits/Henkin.lean",
+        "GaussianModel/Foundations/Ultralimits/Product.lean",
+        "GaussianModel/Foundations/Ultralimits/Quotient.lean"
+      ]
+    }
+  },
+  "modules": {
+    "GaussianModel/Foundations/Ultralimits/Sites.lean": {
+      "imports": [
+        "GaussianModel/Foundations/Ultralimits/Completeness.lean",
+        "GaussianModel/Foundations/Ultralimits/SiteAction.lean"
+      ],
+      "lines": 120,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Ultralimits/Completeness.lean": {
+      "imports": [
+        "GaussianModel/Foundations/Ultralimits/Defs.lean",
+        "GaussianModel/Foundations/Ultralimits/Diagonal.lean",
+        "GaussianModel/Foundations/Ultralimits/Quotient.lean"
+      ],
+      "lines": 135,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Ultralimits/Defs.lean": {
+      "imports": [
+        "GaussianModel/Foundations/Ultralimits/Product.lean"
+      ],
+      "lines": 110,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Ultralimits/Product.lean": {
+      "imports": [
+        "GaussianModel/Foundations/Ultralimits/Basic.lean"
+      ],
+      "lines": 129,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Ultralimits/Basic.lean": {
+      "imports": [
+        "GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean"
+      ],
+      "lines": 134,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean": {
+      "imports": [
+        "GaussianModel/Foundations/LinearAlgebra/Rank.lean"
+      ],
+      "lines": 184,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/LinearAlgebra/Rank.lean": {
+      "imports": [
+        "GaussianModel/Foundations/LinearAlgebra/Basic.lean",
+        "GaussianModel/Foundations/LinearAlgebra/Lattice.lean"
+      ],
+      "lines": 117,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/LinearAlgebra/Basic.lean": {
+      "imports": [
+        "Mathlib.lean"
+      ],
+      "lines": 219,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/LinearAlgebra/Lattice.lean": {
+      "imports": [
+        "Mathlib.lean"
+      ],
+      "lines": 113,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Ultralimits/Diagonal.lean": {
+      "imports": [
+        "Mathlib.lean"
+      ],
+      "lines": 59,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Ultralimits/Quotient.lean": {
+      "imports": [
+        "GaussianModel/Foundations/Ultralimits/Henkin.lean"
+      ],
+      "lines": 92,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Ultralimits/Henkin.lean": {
+      "imports": [
+        "GaussianModel/Foundations/Ultralimits/Basic.lean"
+      ],
+      "lines": 242,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Ultralimits/SiteAction.lean": {
+      "imports": [
+        "GaussianModel/Foundations/Ultralimits/Basic.lean",
+        "GaussianModel/Foundations/Sites/Supports.lean"
+      ],
+      "lines": 104,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Sites/Supports.lean": {
+      "imports": [
+        "GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean"
+      ],
+      "lines": 221,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean": {
+      "imports": [
+        "GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean"
+      ],
+      "lines": 107,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/ChargedBits/OptimalDegree.lean": {
+      "imports": [
+        "GaussianModel/Foundations/ChargedBits/NearlyNonpositiveDegrees.lean",
+        "GaussianModel/Foundations/Ultralimits/Completeness.lean"
+      ],
+      "lines": 105,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/ChargedBits/NearlyNonpositiveDegrees.lean": {
+      "imports": [
+        "GaussianModel/Foundations/Slopes/Height.lean",
+        "GaussianModel/Foundations/Classes/Metric.lean"
+      ],
+      "lines": 156,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Slopes/Height.lean": {
+      "imports": [
+        "GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean"
+      ],
+      "lines": 196,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Classes/Metric.lean": {
+      "imports": [
+        "GaussianModel/Foundations/Classes/DirectSums.lean",
+        "GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean"
+      ],
+      "lines": 108,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Classes/DirectSums.lean": {
+      "imports": [
+        "GaussianModel/Foundations/Classes/IntegerMatrices.lean"
+      ],
+      "lines": 235,
+      "explicit_sorry_or_axiom_lines": []
+    },
+    "GaussianModel/Foundations/Classes/IntegerMatrices.lean": {
+      "imports": [
+        "GaussianModel/Foundations/LinearAlgebra/Basic.lean"
+      ],
+      "lines": 102,
+      "explicit_sorry_or_axiom_lines": []
+    }
+  }
+}
