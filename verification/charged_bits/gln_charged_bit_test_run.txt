@@ -1,0 +1,23 @@
+conditioned rank mean: 243
+conditioning square bound: 6561
+corner degree: 972
+corner rank: 972
+correlated negative control: 1
+covariance summation by parts: 243
+disjoint covariance: 256
+factorial divisibility: 44
+invariant tilt: 29903
+mass escape negative control: 5
+matrix unit product: 70984
+matrix unit sum: 344
+maximizer tangent: 29903
+near tensor slope: 3860
+negative control bad matrix units: 1
+negative control beta=0: 3
+packing inverse: 1256
+packing surjective: 1256
+quadratic locality: 29903
+rank modularity: 4770
+strict test gap: 4
+tensor degree: 96
+TOTAL: 181580 checks; all passed
