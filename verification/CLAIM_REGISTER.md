@@ -8,9 +8,12 @@
 | C-002 | ChargedBits/Main construction | 69 local modules; 9,775 lines excluding trailing blanks | Partial reconstruction |
 | C-003 | IndexedApproximation.local_val | Quadratic merit, modular rank, supermodularity; exact tests | Algebraic argument reconstructed, finite analogues tested |
 | C-004 | Approx.exists_packing | Matrix-unit and inverse identities; finite exact tests | Algebraic argument reconstructed, model existence conditional |
-| C-005 | IndexedApproximation.exists_final and exists_best | Source examination of filters, reachable degree envelope and finite-sum bound | Full ultralimit reconstruction pending |
+| C-005 | IndexedApproximation.exists_final and exists_best | Source examination of filters, reachable degree envelope and finite-sum bound | Optimal-degree ultralimit reconstructed in U-002; IndexedApproximation application still pending |
 | C-006 | IndexedApproximation.stages and Final.pure | Conditioning identities, weighted variance and finite tests | Transfinite and slope arguments pending |
 | C-007 | subDegree_le_of_near, near_tens, subDegree_tens | Coordinate tensor and slope tests | Abstract proof not independently certified |
 | C-008 | FirstChargedBitModelsExist; Seed.claim through Cube construction | Source-level dependency trace | Independent foundational existence proof pending |
+
+| U-001 | UltraOn.exists_sited; Null.exists_quotient | [Ultralimit audit](ultralimits/PROOF_AUDIT.md), 15 local modules, finite quotient/relations/site tests | Conditional construction reconstructed, no decisive gap identified; kernel replay open |
+| U-002 | TestsBoundedBy.exists_best | [Ultralimit audit](ultralimits/PROOF_AUDIT.md), 18 local modules, exact diagonal/envelope/fibre tests | Conditional construction reconstructed, no decisive gap identified; application and kernel replay open |
 
 A mapped or tested claim is not a statement of general mathematical validity. No local Lean kernel results are available yet.
