@@ -10,3 +10,5 @@
 8. Improve negative controls and test coverage (including non-coordinate tensor models); preserve earlier raw logs rather than retrospectively modifying them.
 
 No item above is presented as a known counterexample or established defect.
+
+9. Con-ron statement comparison and kernel: external capacity decline (not proof rejection). Root-sharded recovery protocol and tested configuration planner in [conron/README.md](conron/README.md); actual exporter and kernel pilot, original-export coverage, and remaining full checks are outstanding.
