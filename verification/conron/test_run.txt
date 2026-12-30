@@ -1,0 +1,10 @@
+test_changed_config (__main__.Tests.test_changed_config) ... ok
+test_groups (__main__.Tests.test_groups) ... ok
+test_plan (__main__.Tests.test_plan) ... ok
+test_split_coverage (__main__.Tests.test_split_coverage) ... ok
+test_status (__main__.Tests.test_status) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.182s
+
+OK
