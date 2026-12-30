@@ -10,6 +10,7 @@ This is a research audit, not a claim to have established the announced results.
 - [Geometric height and crossing audit](verification/geometry/)
 - [Charged-bit model audit](verification/charged_bits/)
 - [Ultralimit and optimal-degree audit](verification/ultralimits/PROOF_AUDIT.md)
+- [Con-ron capacity recovery](verification/conron/README.md)
 - [SHA-256 manifest](verification/SHA256SUMS)
 
 ## Reproduction
