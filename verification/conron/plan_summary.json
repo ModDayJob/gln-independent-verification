@@ -1,0 +1,400 @@
+{
+  "baseline": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+  "config_sha256": "ed38cb3f4b485b1110c11b77529d609d00f75b31283bc1e75ced2452e8e7b18e",
+  "modules": {
+    "challenge": "Challenge",
+    "solution": "Results.All"
+  },
+  "extras": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice",
+    "Quot",
+    "Quot.mk",
+    "Quot.lift",
+    "Quot.ind",
+    "Nat.add",
+    "Nat.sub",
+    "Nat.mul",
+    "Nat.pow",
+    "Nat.gcd",
+    "Nat.div",
+    "Nat.mod",
+    "Nat.beq",
+    "Nat.ble",
+    "Nat.land",
+    "Nat.lor",
+    "Nat.xor",
+    "Nat.shiftLeft",
+    "Nat.shiftRight",
+    "String.ofList",
+    "Char.ofNat",
+    "List",
+    "eagerReduce",
+    "Nat",
+    "String",
+    "String.mk",
+    "Char",
+    "optParam",
+    "autoParam",
+    "semiOutParam",
+    "outParam"
+  ],
+  "theorem_count": 3858,
+  "shards": [
+    {
+      "id": "s0000",
+      "theorems": 1,
+      "first": "Results.words",
+      "last": "Results.words"
+    },
+    {
+      "id": "s0001",
+      "theorems": 1,
+      "first": "Results.cusp_forms_are_covers",
+      "last": "Results.cusp_forms_are_covers"
+    },
+    {
+      "id": "s0002",
+      "theorems": 1,
+      "first": "Results.ramanujan_selberg",
+      "last": "Results.ramanujan_selberg"
+    },
+    {
+      "id": "s0003",
+      "theorems": 1,
+      "first": "Results.riemann_hypothesis_standard_and_pairs",
+      "last": "Results.riemann_hypothesis_standard_and_pairs"
+    },
+    {
+      "id": "s0004",
+      "theorems": 1,
+      "first": "Results.base_change_induction_strong_artin",
+      "last": "Results.base_change_induction_strong_artin"
+    },
+    {
+      "id": "s0005",
+      "theorems": 1,
+      "first": "Results.purity_and_riemann_hypothesis",
+      "last": "Results.purity_and_riemann_hypothesis"
+    },
+    {
+      "id": "s0006",
+      "theorems": 1,
+      "first": "Results.eigenvalue_one_quarter_implies_artin",
+      "last": "Results.eigenvalue_one_quarter_implies_artin"
+    },
+    {
+      "id": "s0007",
+      "theorems": 1,
+      "first": "Results.cusp_forms_equiv_irreducible_representations",
+      "last": "Results.cusp_forms_equiv_irreducible_representations"
+    },
+    {
+      "id": "s0008",
+      "theorems": 1,
+      "first": "Results.functoriality_all_representations",
+      "last": "Results.functoriality_all_representations"
+    },
+    {
+      "id": "s0009",
+      "theorems": 1,
+      "first": "Results.galois_to_automorphic",
+      "last": "Results.galois_to_automorphic"
+    },
+    {
+      "id": "s0010",
+      "theorems": 1,
+      "first": "Results.riemann_hypothesis_automorphic_and_sato_tate",
+      "last": "Results.riemann_hypothesis_automorphic_and_sato_tate"
+    },
+    {
+      "id": "s0011",
+      "theorems": 1,
+      "first": "Results.automorphic_to_galois",
+      "last": "Results.automorphic_to_galois"
+    },
+    {
+      "id": "s0012",
+      "theorems": 1,
+      "first": "Results.arithmetic_representations_de_rham",
+      "last": "Results.arithmetic_representations_de_rham"
+    },
+    {
+      "id": "s0013",
+      "theorems": 1,
+      "first": "Results.weight_monodromy_theorem",
+      "last": "Results.weight_monodromy_theorem"
+    },
+    {
+      "id": "s0014",
+      "theorems": 1,
+      "first": "Results.artin_type_implies_artin",
+      "last": "Results.artin_type_implies_artin"
+    },
+    {
+      "id": "s0015",
+      "theorems": 1,
+      "first": "Results.weights_zero_one_iff_abelian_varieties",
+      "last": "Results.weights_zero_one_iff_abelian_varieties"
+    },
+    {
+      "id": "s0016",
+      "theorems": 1,
+      "first": "Results.hasse_weil_smooth_proper",
+      "last": "Results.hasse_weil_smooth_proper"
+    },
+    {
+      "id": "s0017",
+      "theorems": 1,
+      "first": "Results.section_conjecture_theorem",
+      "last": "Results.section_conjecture_theorem"
+    },
+    {
+      "id": "s0018",
+      "theorems": 1,
+      "first": "Results.p_curvature_theorem",
+      "last": "Results.p_curvature_theorem"
+    },
+    {
+      "id": "s0019",
+      "theorems": 1,
+      "first": "Results.ramanujan",
+      "last": "Results.ramanujan"
+    },
+    {
+      "id": "s0020",
+      "theorems": 1,
+      "first": "Results.riemannForMotives",
+      "last": "Results.riemannForMotives"
+    },
+    {
+      "id": "s0021",
+      "theorems": 1,
+      "first": "Results.automorphyOfMotives",
+      "last": "Results.automorphyOfMotives"
+    },
+    {
+      "id": "s0022",
+      "theorems": 1,
+      "first": "Results.grandRiemann",
+      "last": "Results.grandRiemann"
+    },
+    {
+      "id": "s0023",
+      "theorems": 1,
+      "first": "Results.eigenvalueOneQuarter",
+      "last": "Results.eigenvalueOneQuarter"
+    },
+    {
+      "id": "s0024",
+      "theorems": 1,
+      "first": "Results.points_are_zeros_definition",
+      "last": "Results.points_are_zeros_definition"
+    },
+    {
+      "id": "s0025",
+      "theorems": 1,
+      "first": "Results.shtukas_definition",
+      "last": "Results.shtukas_definition"
+    },
+    {
+      "id": "s0026",
+      "theorems": 1,
+      "first": "Results.periodRings",
+      "last": "Results.periodRings"
+    },
+    {
+      "id": "s0027",
+      "theorems": 1,
+      "first": "Results.arthurForm",
+      "last": "Results.arthurForm"
+    },
+    {
+      "id": "s0028",
+      "theorems": 1,
+      "first": "Results.genericTempered",
+      "last": "Results.genericTempered"
+    },
+    {
+      "id": "s0029",
+      "theorems": 128,
+      "first": "SymplecticTransfer.normalizedHaar._proof_1",
+      "last": "AutomorphicRepresentationsGL.RecFun._proof_1"
+    },
+    {
+      "id": "s0030",
+      "theorems": 128,
+      "first": "AutomorphicRepresentationsGL.RecFun._proof_2",
+      "last": "PadicHodge.instCommRingBcris._proof_24"
+    },
+    {
+      "id": "s0031",
+      "theorems": 128,
+      "first": "PadicHodge.instCommRingBcris._proof_25",
+      "last": "FontaineMazurTheory.Automorphy.CMFields.matrixOf._proof_4"
+    },
+    {
+      "id": "s0032",
+      "theorems": 128,
+      "first": "FontaineMazurTheory.Automorphy.CMFields.IsParameterOf._proof_1",
+      "last": "PeriodRingTheory.instFieldTiltFractionField₅._proof_3"
+    },
+    {
+      "id": "s0033",
+      "theorems": 128,
+      "first": "PeriodRingTheory.instFieldTiltFractionField₅._proof_30",
+      "last": "PeriodRingTheory.eigenvector_teichmullerLog"
+    },
+    {
+      "id": "s0034",
+      "theorems": 128,
+      "first": "PeriodRingTheory.norm_sharp_sub_one",
+      "last": "FontaineMazurTheory.Local.Parameters.AtEll.instCommRingBcris._proof_6"
+    },
+    {
+      "id": "s0035",
+      "theorems": 128,
+      "first": "FontaineMazurTheory.Local.Parameters.AtEll.instCommRingBcris._proof_7",
+      "last": "PadicHodge.instCommRingAinfWithCoefficients._proof_11"
+    },
+    {
+      "id": "s0036",
+      "theorems": 128,
+      "first": "PadicHodge.instCommRingAinfWithCoefficients._proof_12",
+      "last": "PadicHodge.instCommRingBdRPlusWithCoefficients._proof_40"
+    },
+    {
+      "id": "s0037",
+      "theorems": 128,
+      "first": "PadicHodge.instCommRingBdRPlusWithCoefficients._proof_41",
+      "last": "BaseChangeAndInduction.QuadraticCharacterInduction.iI._proof_2"
+    },
+    {
+      "id": "s0038",
+      "theorems": 128,
+      "first": "BaseChangeAndInduction.QuadraticCharacterInduction.continuous_iI",
+      "last": "EtaleCohomologyTheory.DerivedArrowOver.instModule._proof_3"
+    },
+    {
+      "id": "s0039",
+      "theorems": 128,
+      "first": "EtaleCohomologyTheory.DerivedArrowOver.instModule._proof_4",
+      "last": "LocalCorrespondence.WD.IsSpecialTwist._proof_1"
+    },
+    {
+      "id": "s0040",
+      "theorems": 128,
+      "first": "LocalCorrespondence.WD.IsInd._proof_1",
+      "last": "ReciprocityAllWeights.EtaleCohomologyOfVarieties.Space.π._proof_3"
+    },
+    {
+      "id": "s0041",
+      "theorems": 128,
+      "first": "ReciprocityAllWeights.EtaleCohomologyOfVarieties.X_mem",
+      "last": "GaussianFoundations.Flow.unitSlab._proof_2"
+    },
+    {
+      "id": "s0042",
+      "theorems": 128,
+      "first": "GaussianFoundations.Flow.instBorelSpaceCarrier",
+      "last": "GaussianFoundations.Flag.joint_univ"
+    },
+    {
+      "id": "s0043",
+      "theorems": 128,
+      "first": "GaussianFoundations.Flag.joint_and",
+      "last": "GaussianFoundations.Curve.tr_one"
+    },
+    {
+      "id": "s0044",
+      "theorems": 128,
+      "first": "GaussianFoundations.Curve.tr_tr",
+      "last": "GaussianFoundations.Flag.instAdd._proof_2"
+    },
+    {
+      "id": "s0045",
+      "theorems": 128,
+      "first": "GaussianFoundations.Flag.d2_triangle",
+      "last": "FiniteCoverTheory.Statement.Always._proof_1"
+    },
+    {
+      "id": "s0046",
+      "theorems": 128,
+      "first": "FiniteCoverTheory.Statement.HasWeight._proof_1",
+      "last": "MainClauses.IntegralRep.Rep.IsIso._proof_1"
+    },
+    {
+      "id": "s0047",
+      "theorems": 128,
+      "first": "MainClauses.IntegralRep.cyclotomic._proof_1",
+      "last": "GeneralLinearForms.MainStatements₂.Least2.IsArtin._proof_2"
+    },
+    {
+      "id": "s0048",
+      "theorems": 128,
+      "first": "GeneralLinearForms.MainStatements₂.Least2.IsArtin._proof_3",
+      "last": "MainClauses.ArithmeticGeometry.Artin.RankTwo._proof_1"
+    },
+    {
+      "id": "s0049",
+      "theorems": 128,
+      "first": "MainClauses.ArithmeticGeometry.Eigen.IsVector._proof_1",
+      "last": "MainClauses.ArithmeticGeometry.FunctorialOperations.InducedWeilDeligne._proof_2"
+    },
+    {
+      "id": "s0050",
+      "theorems": 128,
+      "first": "MainClauses.ArithmeticGeometry.FunctorialOperations.InducedWeilDeligne._proof_3",
+      "last": "MainClauses.ArithmeticGeometry.Chow.Laws._proof_1"
+    },
+    {
+      "id": "s0051",
+      "theorems": 128,
+      "first": "MainClauses.ArithmeticGeometry.Proper.WeightMonodromyOverPadicFields._proof_1",
+      "last": "MainClauses.ArithmeticGeometry.ProperChow.Motive._proof_2"
+    },
+    {
+      "id": "s0052",
+      "theorems": 128,
+      "first": "MainClauses.ArithmeticGeometry.ProperChow.Roofs._proof_1",
+      "last": "ShtukaTheory.contr._proof_2"
+    },
+    {
+      "id": "s0053",
+      "theorems": 128,
+      "first": "ShtukaTheory.formAt._proof_1",
+      "last": "SectionsAndComplements.instCommRingFn._proof_45"
+    },
+    {
+      "id": "s0054",
+      "theorems": 128,
+      "first": "SectionsAndComplements.instCommRingFn._proof_46",
+      "last": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.inn._proof_4"
+    },
+    {
+      "id": "s0055",
+      "theorems": 128,
+      "first": "MainClauses.AnabelianReciprocity.Forms.HyperbolicCurveLGroup.inn._proof_5",
+      "last": "SectionsAndComplements.Close.FunctorialLifts.IsLiftAt._proof_1"
+    },
+    {
+      "id": "s0056",
+      "theorems": 128,
+      "first": "SectionsAndComplements.Close.FunctorialLifts.IsLiftAt._proof_2",
+      "last": "SectionsAndComplements.Close.Gq.IsoTo._proof_1"
+    },
+    {
+      "id": "s0057",
+      "theorems": 128,
+      "first": "SectionsAndComplements.Close.Gq.IsExp._proof_1",
+      "last": "MainClauses.AnabelianReciprocity.Tower.firstCohomologyMap._proof_1"
+    },
+    {
+      "id": "s0058",
+      "theorems": 117,
+      "first": "MainClauses.AnabelianReciprocity.Tower.homologyTrace._proof_1",
+      "last": "SectionsAndComplements.Close.SplitReductiveGroups.Measures._proof_2"
+    }
+  ]
+}
