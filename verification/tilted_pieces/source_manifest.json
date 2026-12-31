@@ -1,0 +1,177 @@
+{
+  "upstream": "constantterm/gln",
+  "commit": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+  "scope": "Pinned source retrieval and import-line comparison; no kernel-level dependency certificate",
+  "local_modules": 28,
+  "all_source_imports_match": true,
+  "files": [
+    {
+      "path": "GaussianModel/Foundations/ChargedBits/ApproximateActions.lean",
+      "blob_sha": "d6104fd0e9c8e4eca19ba4f218b90ecd79f072b5",
+      "lines": 89,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/ChargedBits/Covariances.lean",
+      "blob_sha": "0b38133bb210f936d3ff0cb6784ac7de7e044ff5",
+      "lines": 106,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/ChargedBits/NearlyNonpositiveDegrees.lean",
+      "blob_sha": "397dace4a0259aa222e4d8827f3d19780e2974ed",
+      "lines": 156,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/ChargedBits/RingActionGraphs.lean",
+      "blob_sha": "fdf0e5176d8ca0fc7b11447b002e0426cb4942b1",
+      "lines": 142,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/ChargedBits/Tilt.lean",
+      "blob_sha": "ac001cf290bca3bfa6d21217a96280cf5be9a22a",
+      "lines": 211,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/ChargedBits/TiltedPieces.lean",
+      "blob_sha": "8e5643e17c43c9502efe7a123354e7f3491a4c6f",
+      "lines": 185,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Classes/DirectSums.lean",
+      "blob_sha": "bb61c1b3ad37699e92bbee55cffa8c787570b35c",
+      "lines": 235,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Classes/IntegerMatrices.lean",
+      "blob_sha": "84216089d9fe31f6ece5863dcd802bc4a140eaf1",
+      "lines": 102,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Classes/Metric.lean",
+      "blob_sha": "968c98465b076ba1f43292657bec4cb75f55627a",
+      "lines": 108,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean",
+      "blob_sha": "dd4354963601acf62fe953c925cb74bff00e4afc",
+      "lines": 107,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/LinearAlgebra/Basic.lean",
+      "blob_sha": "c1c1d3f762341efa4c67fb4b1a8e2cf58e7d49c1",
+      "lines": 219,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean",
+      "blob_sha": "c644bc1b3b858a577ff40443ae2a14b39efe42b1",
+      "lines": 184,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/LinearAlgebra/Lattice.lean",
+      "blob_sha": "94762ca6720bed15c9c42fd17747751920ecb751",
+      "lines": 113,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/LinearAlgebra/Rank.lean",
+      "blob_sha": "5694d381036a57c2e82bfec11b60194dfd1d081b",
+      "lines": 117,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Sites/Supports.lean",
+      "blob_sha": "9e39bd83563c2fd16ca255037694bac3fcc2e53a",
+      "lines": 221,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Slopes/ConvexAnalysis.lean",
+      "blob_sha": "3843e13758b157ce33cdb5d27f9901220d838281",
+      "lines": 140,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Slopes/HarderNarasimhanSteps.lean",
+      "blob_sha": "eecbccdaaa58a3dda344f5e333b5a7d5b1817092",
+      "lines": 273,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Slopes/Height.lean",
+      "blob_sha": "f90b37217a3a7cb5e27f13c1e67f874d38060292",
+      "lines": 196,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Slopes/RankDegreeLattice.lean",
+      "blob_sha": "abf01042ad5e74627bfd918e85375eed706d5864",
+      "lines": 213,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Ultralimits/Basic.lean",
+      "blob_sha": "6630ea8929fa5bd7d638b35a63bb7cce5da676da",
+      "lines": 134,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Ultralimits/Completeness.lean",
+      "blob_sha": "79f9923b83a0b44a02574b15a14901e701b81131",
+      "lines": 135,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Ultralimits/Defs.lean",
+      "blob_sha": "e9760db73aad1c63b240647aebefdc001f35d4e5",
+      "lines": 110,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Ultralimits/Diagonal.lean",
+      "blob_sha": "9403ac22c9cdc07c79299c141b185841f69a7ee4",
+      "lines": 59,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Ultralimits/Henkin.lean",
+      "blob_sha": "fba392628fa340f4e5a2ab7618b64edc83034078",
+      "lines": 242,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Ultralimits/Product.lean",
+      "blob_sha": "ce81db1148561fa750199bf03ecd49a969596cf5",
+      "lines": 129,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Ultralimits/Quotient.lean",
+      "blob_sha": "7b6734b7438b6938799eaebc87f58f84544a437f",
+      "lines": 92,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Ultralimits/Subquotient.lean",
+      "blob_sha": "420cb7bb09f2e15934b1068ce8a8fe58f60eaa7f",
+      "lines": 184,
+      "imports_match": true
+    },
+    {
+      "path": "GaussianModel/Foundations/Ultralimits/SubquotientRank.lean",
+      "blob_sha": "97a0726824134980b5140ead725e53a71830d3ef",
+      "lines": 108,
+      "imports_match": true
+    }
+  ]
+}
