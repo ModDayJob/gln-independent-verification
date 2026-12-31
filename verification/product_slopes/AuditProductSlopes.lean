@@ -1,0 +1,16 @@
+-- Diagnostic only; execute in the pinned upstream Lean project.
+import GaussianModel.Foundations.ChargedBits.SlopeSpread
+
+#print axioms GaussianFoundations.TestsBoundedBy.IndexedApproximation.Final.cov_eq_zero
+#print axioms GaussianFoundations.TestsBoundedBy.IndexedApproximation.Final.likely_le
+#print axioms GaussianFoundations.TestsBoundedBy.IndexedApproximation.Final.both_named_le
+#print axioms GaussianFoundations.TestsBoundedBy.IndexedApproximation.Final.both_le
+#print axioms GaussianFoundations.TestsBoundedBy.IndexedApproximation.Final.pure
+#print axioms GaussianFoundations.TestsBoundedBy.exists_weight_bound₂
+#print axioms GaussianFoundations.TestsBoundedBy.Quot.exists_near
+#print axioms GaussianFoundations.TestsBoundedBy.subDegree_le_of_near
+#print axioms GaussianFoundations.TestsBoundedBy.rk_corner
+#print axioms GaussianFoundations.TestsBoundedBy.subDegree_tens_sup_tens_le
+#print axioms GaussianFoundations.TestsBoundedBy.subDegree_tens
+#print axioms GaussianFoundations.TestsBoundedBy.subDegree_tens_sup_tens
+#print axioms GaussianFoundations.TestsBoundedBy.near_tens
