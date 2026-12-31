@@ -1,0 +1,24 @@
+both_le scalar envelope: 48,843
+corner degree: 11,664
+corner rank: 11,664
+cut begins at top: 27
+cut ends at zero: 27
+cut nested maximizers: 2,016
+cut positive-part majorant: 459
+cut slope bracket: 47
+cut sum slopes: 27
+cut sum weights: 27
+degree tensor identity: 2,025
+foundational degree fibre: 17,175
+foundational rank fibre: 17,175
+heavy projection estimate: 11,880
+heavy projection interval: 11,880
+missing Near counterexample: 1
+near_tens zero error: 23,814
+nonpure rank countermodel: 1
+pure rank multiplicativity: 25
+ramp coefficient signs: 126
+subDegree_le_of_near positive error: 47,628
+two ramp upper envelope: 13,230
+TOTAL: 219,761 assertions passed
+F2^2 subspaces: 5 F2^4 subspaces: 67 quotient intervals: 12
