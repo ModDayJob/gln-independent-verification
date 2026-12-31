@@ -1,0 +1,9 @@
+test_classification (__main__.Tests.test_classification) ... ok
+test_exact_prefix (__main__.Tests.test_exact_prefix) ... ok
+test_scope (__main__.Tests.test_scope) ... ok
+test_truncated_line (__main__.Tests.test_truncated_line) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.038s
+
+OK
