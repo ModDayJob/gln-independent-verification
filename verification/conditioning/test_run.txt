@@ -1,0 +1,11 @@
+Young bound: 407
+cut Abel sign and identity: 576
+likely_ge quantitative bound: 2352
+rank fibre all maps: 400
+square completion: 363
+tilt fibre all admissible flags: 6025
+tilt fibre negative control: 1
+unbounded tail negative control: 4
+weighted variation bound: 1323
+TOTAL: 11451 assertions passed
+Scope: exact rational and finite F_2^2 identities, not general model existence or Lean replay.
