@@ -1,0 +1,38 @@
+axes bilinear extension: 500
+coordinate permutation equivariance: 101,512
+crossing adjacent-cut full rank: 8
+cube Euclidean distance: 1,364
+cube Hamming covariance: 1,364
+cube antipodal: 62
+cube centered norm: 62
+diagonal modular contradiction: 40,401
+diagonal size bound: 100
+diagonal slack necessary: 1
+digit residual identity: 11,852
+digit telescope: 2,000
+extremal area equality: 77
+fourth moment shell pointwise bound: 603
+gate swap absorption: 202,800
+lattice excess swap: 4,000
+lattice modular volume: 4,000
+layer quotient join: 762
+layer quotient meet: 762
+layer quotient rank: 172
+local gate bijective: 150
+midpoint coordinate opposite: 4,000
+midpoint square identity: 4,000
+nearSpan negative control ordinary rank: 4
+normalized layer rank bounds: 4,000
+operator graph rank: 8,192
+rank null quotient modularity: 20,736
+rank null quotient order: 20,736
+rank-nullity finite graph: 8,192
+small generators bounded: 2,500
+small generators preserve error: 2,500
+square ab/cd cut rank: 360
+square bc/da cut rank: 360
+square nonnegative integral entries: 360
+swap symmetric difference: 69,904
+volume integral rescaling: 90
+weak limit moment-loss negative control: 98
+TOTAL: 518,584 assertions passed
