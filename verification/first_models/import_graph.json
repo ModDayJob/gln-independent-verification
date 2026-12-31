@@ -1,0 +1,661 @@
+{
+  "commit": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+  "roots": [
+    "GaussianModel/Foundations/PlanarCrossing/Main.lean",
+    "GaussianModel/Foundations/Cube/Main.lean",
+    "GaussianModel/Foundations/ChargedBits/InitialAction.lean"
+  ],
+  "local_modules": 183,
+  "missing": [],
+  "external": [
+    "Mathlib"
+  ],
+  "imports": {
+    "GaussianModel/Foundations/ChargedBits/Defs.lean": [
+      "GaussianModel.Foundations.ChargedBits.LargeMatrices",
+      "GaussianModel.Foundations.Defs.FactorExchange",
+      "GaussianModel.Foundations.Flag.Defs"
+    ],
+    "GaussianModel/Foundations/ChargedBits/InitialAction.lean": [
+      "GaussianModel.Foundations.ChargedBits.Defs"
+    ],
+    "GaussianModel/Foundations/ChargedBits/LargeMatrices.lean": [
+      "GaussianModel.Foundations.Defs.Code"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ApproximateSpans/BohrTransference.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.ApproximateSpans"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ApproximateSpans/TensorProduct.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.Ladders.Defs",
+      "GaussianModel.Foundations.CostComplexityMeasures.ApproximateSpans.BohrTransference"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/AuxiliaryRegisters/FunnelsWithGap.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.Ladders.Basic"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/AuxiliaryRegisters/Main.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.AuxiliaryRegisters.SingleStep"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/AuxiliaryRegisters/SingleStep.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.AuxiliaryRegisters.FunnelsWithGap"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/ArrayFamilies.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.Expansion",
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.ModerateNumbers"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/AuxiliaryRegisters.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.ArrayFamilies"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/Expansion.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.Ladders.Basic",
+      "GaussianModel.Foundations.CostComplexityMeasures.ApproximateSpans.TensorProduct"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/FixedParameterComplexity.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.AuxiliaryRegisters"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/FunnelDirectSums.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.RegisterMatrices",
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.TriangularBlocks"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/GatesAndShifts.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.RegisterMatrices",
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.ProductFormula"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/IntegerArrayCostShort.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.ProductFormula"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/LargeNumbers.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.FixedParameterComplexity"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/LimitingComplexity.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.GatesAndShifts",
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.FunnelDirectSums",
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.RegisterSizes"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/MergingBound.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.LimitingComplexity"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/ModerateNumbers.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/ProductFormula.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.LargeNumbers",
+      "GaussianModel.Foundations.CostComplexityMeasures.Defs"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/RegisterMatrices.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.LargeNumbers"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/RegisterSizes.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.ThreeShears"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/ThreeShears.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.IntegerArrayCostShort",
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.RegisterMatrices"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/ComplexityCalculus/TriangularBlocks.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.LargeNumbers"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/Defs.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/Ladders/Basic.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.Ladders.Defs"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/Ladders/Defs.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/Main.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.ComplexityCalculus.MergingBound",
+      "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.Main",
+      "GaussianModel.Foundations.CostComplexityMeasures.AuxiliaryRegisters.Main"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/ArrayNetworks.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.ZeroOneArrays"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/Constructions.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.ArrayNetworks",
+      "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.FunctionalExistence"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/CycleNetworks.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.ArrayNetworks",
+      "GaussianModel.Foundations.CostComplexityMeasures.Ladders.Defs"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/FreeMerging.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.FunctionalComparison"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/FunctionalComparison.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.CycleNetworks",
+      "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.Constructions"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/FunctionalExistence.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/Main.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.MainTheorem"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/MainTheorem.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.SupportingFunctionalsPrice.FreeMerging",
+      "GaussianModel.Foundations.CostComplexityMeasures.ApproximateSpans.BohrTransference"
+    ],
+    "GaussianModel/Foundations/CostComplexityMeasures/SupportingFunctionalsPrice/ZeroOneArrays.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/Cube/Centre/ConstantLengths.lean": [
+      "GaussianModel.Foundations.Cube.Centre.LocalLength",
+      "GaussianModel.Foundations.Cube.Defs"
+    ],
+    "GaussianModel/Foundations/Cube/Centre/LatticeBuilding.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/Cube/Centre/Layer.lean": [
+      "GaussianModel.Foundations.Cube.RingAction",
+      "GaussianModel.Foundations.Ultralimits.Completeness"
+    ],
+    "GaussianModel/Foundations/Cube/Centre/LocalLength.lean": [
+      "GaussianModel.Foundations.Cube.Centre.ShortLattices"
+    ],
+    "GaussianModel/Foundations/Cube/Centre/LocalModules.lean": [
+      "GaussianModel.Foundations.Cube.RankSpaces.DefinableLattices",
+      "GaussianModel.Foundations.Cube.Volumes.Basic"
+    ],
+    "GaussianModel/Foundations/Cube/Centre/Main.lean": [
+      "GaussianModel.Foundations.Cube.Centre.Layer",
+      "GaussianModel.Foundations.Cube.Centre.ConstantLengths",
+      "GaussianModel.Foundations.Cube.Centre.ViewFromLattice"
+    ],
+    "GaussianModel/Foundations/Cube/Centre/ShortLattices.lean": [
+      "GaussianModel.Foundations.Cube.Centre.LocalModules",
+      "GaussianModel.Foundations.Cube.Centre.LatticeBuilding"
+    ],
+    "GaussianModel/Foundations/Cube/Centre/ViewFromLattice.lean": [
+      "GaussianModel.Foundations.Cube.Centre.LatticeBuilding",
+      "GaussianModel.Foundations.Flag.Integrals",
+      "GaussianModel.Foundations.Flag.Subquotient"
+    ],
+    "GaussianModel/Foundations/Cube/Defs.lean": [
+      "GaussianModel.Foundations.Cube.RingAction",
+      "GaussianModel.Foundations.Cube.Height.Defs",
+      "GaussianModel.Foundations.Cube.Volumes.Defs",
+      "GaussianModel.Foundations.Flag.Defs"
+    ],
+    "GaussianModel/Foundations/Cube/Height/ConstantGauge.lean": [
+      "GaussianModel.Foundations.Cube.Height.Gauge"
+    ],
+    "GaussianModel/Foundations/Cube/Height/DefinableSubspaces.lean": [
+      "GaussianModel.Foundations.Cube.Height.ConstantGauge",
+      "GaussianModel.Foundations.Cube.RingAction"
+    ],
+    "GaussianModel/Foundations/Cube/Height/Defs.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/Cube/Height/Gauge.lean": [
+      "GaussianModel.Foundations.Cube.Height.Defs"
+    ],
+    "GaussianModel/Foundations/Cube/Height/InvariantMean.lean": [
+      "GaussianModel.Foundations.Cube.Volumes.ConvexDuality"
+    ],
+    "GaussianModel/Foundations/Cube/Height/LocalDegrees.lean": [
+      "GaussianModel.Foundations.Cube.Height.DefinableSubspaces"
+    ],
+    "GaussianModel/Foundations/Cube/Height/Main.lean": [
+      "GaussianModel.Foundations.Cube.Height.LocalDegrees",
+      "GaussianModel.Foundations.Cube.Height.InvariantMean"
+    ],
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/AdmissibleCoefficients.lean": [
+      "GaussianModel.Foundations.ChargedBits.LargeMatrices",
+      "GaussianModel.Foundations.CostComplexityMeasures.Defs"
+    ],
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/CubeAxes.lean": [
+      "GaussianModel.Foundations.Cube.Defs",
+      "GaussianModel.Foundations.Flag.EuclideanFlags",
+      "GaussianModel.Foundations.ChargedBits.Defs"
+    ],
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/DefinableSubspaces.lean": [
+      "GaussianModel.Foundations.Cube.Height.Main",
+      "GaussianModel.Foundations.Cube.InfinitelyManySites.DegreeLimits"
+    ],
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/DegreeLimits.lean": [
+      "GaussianModel.Foundations.Defs.TensorSubobjectAxioms",
+      "GaussianModel.Foundations.Ultralimits.Completeness"
+    ],
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/FiniteStage.lean": [
+      "GaussianModel.Foundations.Cube.InfinitelyManySites.DefinableSubspaces",
+      "GaussianModel.Foundations.Cube.InfinitelyManySites.AdmissibleCoefficients",
+      "GaussianModel.Foundations.Cube.InfinitelyManySites.CubeAxes",
+      "GaussianModel.Foundations.Cube.InfinitelyManySites.OperatorLimits",
+      "GaussianModel.Foundations.ChargedBits.InitialAction"
+    ],
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/FlagLimits.lean": [
+      "GaussianModel.Foundations.Flag.Limit",
+      "GaussianModel.Foundations.Ultralimits.Completeness"
+    ],
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/Main.lean": [
+      "GaussianModel.Foundations.Cube.InfinitelyManySites.FiniteStage",
+      "GaussianModel.Foundations.Cube.InfinitelyManySites.FlagLimits"
+    ],
+    "GaussianModel/Foundations/Cube/InfinitelyManySites/OperatorLimits.lean": [
+      "GaussianModel.Foundations.Ultralimits.Completeness"
+    ],
+    "GaussianModel/Foundations/Cube/Main.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.Main",
+      "GaussianModel.Foundations.Cube.Volumes.Main",
+      "GaussianModel.Foundations.Cube.Centre.Main",
+      "GaussianModel.Foundations.Cube.InfinitelyManySites.Main"
+    ],
+    "GaussianModel/Foundations/Cube/RankSpaces/Basic.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/Cube/RankSpaces/DefinableLattices.lean": [
+      "GaussianModel.Foundations.Cube.RankSpaces.Basic"
+    ],
+    "GaussianModel/Foundations/Cube/RankSpaces/RankLattices.lean": [
+      "GaussianModel.Foundations.Cube.RankSpaces.DefinableLattices",
+      "GaussianModel.Foundations.LinearAlgebra.Lattice"
+    ],
+    "GaussianModel/Foundations/Cube/RingAction.lean": [
+      "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+    ],
+    "GaussianModel/Foundations/Cube/Volumes/Basic.lean": [
+      "GaussianModel.Foundations.Cube.Volumes.Defs"
+    ],
+    "GaussianModel/Foundations/Cube/Volumes/Compactness.lean": [
+      "GaussianModel.Foundations.Cube.Volumes.MaximumOfRanks"
+    ],
+    "GaussianModel/Foundations/Cube/Volumes/ConvexDuality.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/Cube/Volumes/Defs.lean": [
+      "GaussianModel.Foundations.CostComplexityMeasures.Defs"
+    ],
+    "GaussianModel/Foundations/Cube/Volumes/LatticeSquare.lean": [
+      "GaussianModel.Foundations.Cube.Volumes.Rank",
+      "GaussianModel.Foundations.Cube.RankSpaces.RankLattices",
+      "GaussianModel.Foundations.Flag.TriangleInequality"
+    ],
+    "GaussianModel/Foundations/Cube/Volumes/Main.lean": [
+      "GaussianModel.Foundations.Cube.Volumes.SwapDisplacement"
+    ],
+    "GaussianModel/Foundations/Cube/Volumes/MaximumOfRanks.lean": [
+      "GaussianModel.Foundations.Cube.Volumes.Rank",
+      "GaussianModel.Foundations.Cube.Volumes.ConvexDuality"
+    ],
+    "GaussianModel/Foundations/Cube/Volumes/Rank.lean": [
+      "GaussianModel.Foundations.Cube.Volumes.Basic"
+    ],
+    "GaussianModel/Foundations/Cube/Volumes/RiemannSums.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/Cube/Volumes/SwapDisplacement.lean": [
+      "GaussianModel.Foundations.Cube.Volumes.Compactness",
+      "GaussianModel.Foundations.Cube.Volumes.RiemannSums",
+      "GaussianModel.Foundations.Cube.Volumes.LatticeSquare"
+    ],
+    "GaussianModel/Foundations/Defs/Code.lean": [
+      "GaussianModel.Foundations.Defs.TensorSubobjectAxioms",
+      "GaussianModel.Foundations.Flow.HaarVolume"
+    ],
+    "GaussianModel/Foundations/Defs/FactorExchange.lean": [
+      "GaussianModel.Foundations.Defs.TensorSubobjectAxioms"
+    ],
+    "GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean": [
+      "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+    ],
+    "GaussianModel/Foundations/Flag/CompleteLattice.lean": [
+      "GaussianModel.Foundations.Flag.MonotoneFunctions"
+    ],
+    "GaussianModel/Foundations/Flag/Defs.lean": [
+      "GaussianModel.Foundations.LinearAlgebra.Lattice"
+    ],
+    "GaussianModel/Foundations/Flag/EuclideanFlags.lean": [
+      "GaussianModel.Foundations.Flag.Subquotient"
+    ],
+    "GaussianModel/Foundations/Flag/Integrals.lean": [
+      "GaussianModel.Foundations.Flag.MonotoneFunctions"
+    ],
+    "GaussianModel/Foundations/Flag/JointLaw.lean": [
+      "GaussianModel.Foundations.Flag.Defs",
+      "GaussianModel.Foundations.Flag.Tails"
+    ],
+    "GaussianModel/Foundations/Flag/Limit.lean": [
+      "GaussianModel.Foundations.Flag.Steps",
+      "GaussianModel.Foundations.Flag.Subquotient"
+    ],
+    "GaussianModel/Foundations/Flag/Map.lean": [
+      "GaussianModel.Foundations.Flag.Integrals"
+    ],
+    "GaussianModel/Foundations/Flag/MonotoneFunctions.lean": [
+      "GaussianModel.Foundations.Flag.JointLaw"
+    ],
+    "GaussianModel/Foundations/Flag/Steps.lean": [
+      "GaussianModel.Foundations.Flag.CompleteLattice"
+    ],
+    "GaussianModel/Foundations/Flag/Subquotient.lean": [
+      "GaussianModel.Foundations.Flag.Sum"
+    ],
+    "GaussianModel/Foundations/Flag/Sum.lean": [
+      "GaussianModel.Foundations.Flag.CompleteLattice",
+      "GaussianModel.Foundations.Flag.Map"
+    ],
+    "GaussianModel/Foundations/Flag/Tails.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/Flag/TriangleInequality.lean": [
+      "GaussianModel.Foundations.Flag.Subquotient"
+    ],
+    "GaussianModel/Foundations/Flow/Defs.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/Flow/HaarVolume.lean": [
+      "GaussianModel.Foundations.Flow.Defs"
+    ],
+    "GaussianModel/Foundations/LinearAlgebra/Basic.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean": [
+      "GaussianModel.Foundations.LinearAlgebra.Rank"
+    ],
+    "GaussianModel/Foundations/LinearAlgebra/Lattice.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/LinearAlgebra/Rank.lean": [
+      "GaussianModel.Foundations.LinearAlgebra.Basic",
+      "GaussianModel.Foundations.LinearAlgebra.Lattice"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/ApproximateSpans.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Defs"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Arithmetic.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Circuit.Logic"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Frame.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Machines"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Grid.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Machines",
+      "GaussianModel.Foundations.PlanarCrossing.PlaneNetworks"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Logic.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Circuit.PropertyCircuits"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Circuit.Part01",
+      "GaussianModel.Foundations.PlanarCrossing.Circuit.Grid",
+      "GaussianModel.Foundations.PlanarCrossing.Circuit.PlaneNetworks",
+      "GaussianModel.Foundations.PlanarCrossing.Circuit.Frame"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/Part01.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Circuit.Arithmetic"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/PlaneNetworks.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.CompressionStatements",
+      "GaussianModel.Foundations.PlanarCrossing.Compression.FrameSums"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Circuit/PropertyCircuits.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Machines"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Diagonal.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Compression.Main",
+      "GaussianModel.Foundations.PlanarCrossing.Machines"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Digits.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Compression.FrameSums"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Compression/FrameSums.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Compression/InductionStep.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Compression.Digits",
+      "GaussianModel.Foundations.PlanarCrossing.PlaneNetworks"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Compression/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Compression.InductionStep"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/CompressionStatements.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.PlaneGraphs"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Cut/Count.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Cut.Shapes"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Cut/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Cut.Count"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Cut/Relabelling.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Cut/Shapes.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Cut.UncountedShapes",
+      "GaussianModel.Foundations.PlanarCrossing.Cut.Tilings"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Cut/Tilings.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Cut.Relabelling"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Cut/UncountedShapes.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Cut.Relabelling"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Defs.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Division/Defs.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.PlaneGraphs"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Division/EdgeIncidenceWire.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Division.Defs"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Division/Euler.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Division.Stage",
+      "GaussianModel.Foundations.PlanarCrossing.Division.EdgeIncidenceWire"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Division/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Division.Pieces",
+      "GaussianModel.Foundations.PlanarCrossing.Division.Euler",
+      "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Division/Pieces.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Division.Ranks",
+      "GaussianModel.Foundations.PlanarCrossing.Division.EdgeIncidenceWire"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Division/Ranks.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Division.Stage"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Division/Stage.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Division.Defs"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/Arrays.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Drawing.Sums"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/Basic.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/Contraction.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Drawing.Basic"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/DrawnNetworksGadget.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Drawing.Arrays",
+      "GaussianModel.Foundations.PlanarCrossing.Drawing.VertexSplitting"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Drawing.TagSubstitution",
+      "GaussianModel.Foundations.PlanarCrossing.Drawing.Contraction"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/Sums.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Drawing.Basic"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/TagSubstitution.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Drawing.DrawnNetworksGadget"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Drawing/VertexSplitting.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Drawing.Basic"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Machines.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.PlaneGraphs"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.ApproximateSpans",
+      "GaussianModel.Foundations.PlanarCrossing.Compression.Diagonal",
+      "GaussianModel.Foundations.PlanarCrossing.Trees.Main",
+      "GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.Main",
+      "GaussianModel.Foundations.PlanarCrossing.Division.Main",
+      "GaussianModel.Foundations.PlanarCrossing.Cut.Main",
+      "GaussianModel.Foundations.PlanarCrossing.Drawing.Main",
+      "GaussianModel.Foundations.PlanarCrossing.Circuit.Main",
+      "GaussianModel.Foundations.PlanarCrossing.SortingNetworks.Main",
+      "GaussianModel.Foundations.PlanarCrossing.Packing.Main",
+      "GaussianModel.Foundations.PlanarCrossing.Surface.Main",
+      "GaussianModel.Foundations.PlanarCrossing.UniversalSystem.Main",
+      "GaussianModel.Foundations.PlanarCrossing.RibbonCutting.Main"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Bounds.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Packing.State"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Line.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Machines"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Packing.Value",
+      "GaussianModel.Foundations.PlanarCrossing.Circuit.Part01"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Packing/RoutingMachine.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Packing.Bounds",
+      "GaussianModel.Foundations.PlanarCrossing.Packing.Words"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Packing/State.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Packing.Line"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Value.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Packing.RoutingMachine"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Packing/Words.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Packing.Line"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Basic.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.PlaneGraphs"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.Soundness",
+      "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Nested.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.SpanningTreeTour"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SimpleGraphs.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.Nested"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/Soundness.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.SimpleGraphs"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/PlanarityCertificate/SpanningTreeTour.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.PlanarityCertificate.Basic"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/PlaneGraphs.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Defs"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/PlaneNetworks.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Codes.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Division.Defs"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Glue.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Division.Defs"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.RibbonCutting.PolynomialCircuit"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/PolynomialCircuit.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.RibbonCutting.System",
+      "GaussianModel.Foundations.PlanarCrossing.Circuit.Part01"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/System.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.RibbonCutting.Words",
+      "GaussianModel.Foundations.PlanarCrossing.RibbonCutting.Codes"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/RibbonCutting/Words.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.RibbonCutting.Glue",
+      "GaussianModel.Foundations.PlanarCrossing.Machines"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/SortingNetworks/BatcherBitonic.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/SortingNetworks/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.SortingNetworks.RoutingMachine",
+      "GaussianModel.Foundations.PlanarCrossing.Circuit.Part01"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/SortingNetworks/RoutingMachine.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Machines",
+      "GaussianModel.Foundations.PlanarCrossing.SortingNetworks.BatcherBitonic"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Surface/FillingIncidence.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Machines"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Surface/Fillings.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Surface.FillingIncidence"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Surface/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Surface.Fillings"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Trees/CrossingHypothesis.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Trees.NetworksOnWirings",
+      "GaussianModel.Foundations.PlanarCrossing.ApproximateSpans"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Trees/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Trees.PlanarNetworks",
+      "GaussianModel.Foundations.PlanarCrossing.PlaneNetworks"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Trees/Moves.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Trees.CrossingHypothesis"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Trees/NetworksOnWirings.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Defs"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Trees/PatchesWiringsGrids.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Trees.Moves",
+      "GaussianModel.Foundations.PlanarCrossing.Trees.PlaneTreesDigits"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Trees/PlanarNetworks.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Trees.PatchesWiringsGrids"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/Trees/PlaneTreesDigits.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.CompressionStatements"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Description.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.UniversalSystem.Runs",
+      "GaussianModel.Foundations.PlanarCrossing.Surface.Main"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/LookupChain.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.Surface.FillingIncidence"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Main.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.UniversalSystem.Description",
+      "GaussianModel.Foundations.PlanarCrossing.Circuit.Part01"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/Runs.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.UniversalSystem.System"
+    ],
+    "GaussianModel/Foundations/PlanarCrossing/UniversalSystem/System.lean": [
+      "GaussianModel.Foundations.PlanarCrossing.UniversalSystem.LookupChain"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Basic.lean": [
+      "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Completeness.lean": [
+      "GaussianModel.Foundations.Ultralimits.Defs",
+      "GaussianModel.Foundations.Ultralimits.Diagonal",
+      "GaussianModel.Foundations.Ultralimits.Quotient"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Defs.lean": [
+      "GaussianModel.Foundations.Ultralimits.Product"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Diagonal.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Henkin.lean": [
+      "GaussianModel.Foundations.Ultralimits.Basic"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Product.lean": [
+      "GaussianModel.Foundations.Ultralimits.Basic"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Quotient.lean": [
+      "GaussianModel.Foundations.Ultralimits.Henkin"
+    ]
+  },
+  "scope": "source import closure; not declaration-level proof dependencies"
+}
