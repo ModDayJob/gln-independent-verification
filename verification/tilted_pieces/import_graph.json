@@ -1,0 +1,107 @@
+{
+  "commit": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+  "root": "GaussianModel/Foundations/ChargedBits/TiltedPieces.lean",
+  "scope": "source-level import closure; not declaration-level dependency or axiom certificate",
+  "local_modules": 28,
+  "missing": [],
+  "external": [
+    "Mathlib"
+  ],
+  "imports": {
+    "GaussianModel/Foundations/ChargedBits/ApproximateActions.lean": [
+      "GaussianModel.Foundations.ChargedBits.Covariances",
+      "GaussianModel.Foundations.ChargedBits.RingActionGraphs"
+    ],
+    "GaussianModel/Foundations/ChargedBits/Covariances.lean": [
+      "GaussianModel.Foundations.Sites.Supports",
+      "GaussianModel.Foundations.ChargedBits.NearlyNonpositiveDegrees"
+    ],
+    "GaussianModel/Foundations/ChargedBits/NearlyNonpositiveDegrees.lean": [
+      "GaussianModel.Foundations.Slopes.Height",
+      "GaussianModel.Foundations.Classes.Metric"
+    ],
+    "GaussianModel/Foundations/ChargedBits/RingActionGraphs.lean": [
+      "GaussianModel.Foundations.Ultralimits.Completeness",
+      "GaussianModel.Foundations.Ultralimits.SubquotientRank"
+    ],
+    "GaussianModel/Foundations/ChargedBits/Tilt.lean": [
+      "GaussianModel.Foundations.Slopes.HarderNarasimhanSteps",
+      "GaussianModel.Foundations.ChargedBits.NearlyNonpositiveDegrees"
+    ],
+    "GaussianModel/Foundations/ChargedBits/TiltedPieces.lean": [
+      "GaussianModel.Foundations.ChargedBits.ApproximateActions",
+      "GaussianModel.Foundations.ChargedBits.Tilt"
+    ],
+    "GaussianModel/Foundations/Classes/DirectSums.lean": [
+      "GaussianModel.Foundations.Classes.IntegerMatrices"
+    ],
+    "GaussianModel/Foundations/Classes/IntegerMatrices.lean": [
+      "GaussianModel.Foundations.LinearAlgebra.Basic"
+    ],
+    "GaussianModel/Foundations/Classes/Metric.lean": [
+      "GaussianModel.Foundations.Classes.DirectSums",
+      "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+    ],
+    "GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean": [
+      "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+    ],
+    "GaussianModel/Foundations/LinearAlgebra/Basic.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/LinearAlgebra/Homomorphisms.lean": [
+      "GaussianModel.Foundations.LinearAlgebra.Rank"
+    ],
+    "GaussianModel/Foundations/LinearAlgebra/Lattice.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/LinearAlgebra/Rank.lean": [
+      "GaussianModel.Foundations.LinearAlgebra.Basic",
+      "GaussianModel.Foundations.LinearAlgebra.Lattice"
+    ],
+    "GaussianModel/Foundations/Sites/Supports.lean": [
+      "GaussianModel.Foundations.Defs.TensorSubobjectAxioms"
+    ],
+    "GaussianModel/Foundations/Slopes/ConvexAnalysis.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/Slopes/HarderNarasimhanSteps.lean": [
+      "GaussianModel.Foundations.Slopes.RankDegreeLattice",
+      "GaussianModel.Foundations.LinearAlgebra.Lattice"
+    ],
+    "GaussianModel/Foundations/Slopes/Height.lean": [
+      "GaussianModel.Foundations.Defs.TensorSubobjectAxioms"
+    ],
+    "GaussianModel/Foundations/Slopes/RankDegreeLattice.lean": [
+      "GaussianModel.Foundations.Slopes.ConvexAnalysis"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Basic.lean": [
+      "GaussianModel.Foundations.LinearAlgebra.Homomorphisms"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Completeness.lean": [
+      "GaussianModel.Foundations.Ultralimits.Defs",
+      "GaussianModel.Foundations.Ultralimits.Diagonal",
+      "GaussianModel.Foundations.Ultralimits.Quotient"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Defs.lean": [
+      "GaussianModel.Foundations.Ultralimits.Product"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Diagonal.lean": [
+      "Mathlib"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Henkin.lean": [
+      "GaussianModel.Foundations.Ultralimits.Basic"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Product.lean": [
+      "GaussianModel.Foundations.Ultralimits.Basic"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Quotient.lean": [
+      "GaussianModel.Foundations.Ultralimits.Henkin"
+    ],
+    "GaussianModel/Foundations/Ultralimits/Subquotient.lean": [
+      "GaussianModel.Foundations.Ultralimits.Basic"
+    ],
+    "GaussianModel/Foundations/Ultralimits/SubquotientRank.lean": [
+      "GaussianModel.Foundations.Ultralimits.Subquotient"
+    ]
+  }
+}
