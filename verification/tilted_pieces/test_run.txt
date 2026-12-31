@@ -1,0 +1,31 @@
+J.err arbitrary finite arity: 2289
+J.rk_down: 3358
+ambient degree fibre: 18857
+ambient rank fibre: 18857
+cut endpoints: 11
+cut mass: 11
+cut mean telescope: 11
+le_sum_down: 1606
+le_sum_induce: 1886
+le_sum_induce per-piece supermodular gap: 4532
+lift saturation and quotient cardinality: 4532
+negative control arbitrary cut violates err: 1
+negative control covariance example valid cut: 1
+negative control non-supermodular merit: 1
+negative control omission of covariance breaks inequality: 1
+negative control tensor purity false: 1
+negative control zero-width quotient: 1
+nested all maximizer ties: 304
+quotient degree fibre: 1248
+quotient degreeAdd: 1248
+quotient degreeUnit zero: 1248
+quotient rank exact: 1248
+quotient rank fibre: 1248
+rk_induce: 4532
+strict positive weight and mean slope: 23
+sum_rk_down: 1606
+sum_rk_induce: 1886
+unit two-sided endpoint bound: 983
+val_left identity: 1606
+TOTAL: 73136 assertions passed
+Scope: exact finite F_2 models and rational arithmetic; not Lean replay or original model existence.
